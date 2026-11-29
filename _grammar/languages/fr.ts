@@ -1,4 +1,4 @@
-import type { GrammarModule } from "#grammar/common";
+import type { GrammarModule, PostProcessorModule } from "../common.ts";
 import {
   findProtectedSpans,
   getSourceLanguage,
@@ -6,8 +6,7 @@ import {
   isProtected,
   type ProcessorOptions,
   withCapitalizeOption,
-} from "#grammar/common";
-import type { PostProcessorModule } from "i18next";
+} from "../common.ts";
 
 const ELIDED_FORMS: Readonly<Record<string, string>> = {
   le: "l",

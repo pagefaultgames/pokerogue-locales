@@ -1,6 +1,5 @@
-import type { GrammarModule } from "#grammar/common";
-import { getSourceLanguage, getStringVariables, type ProcessorOptions, withCapitalizeOption } from "#grammar/common";
-import type { PostProcessorModule } from "i18next";
+import type { GrammarModule, PostProcessorModule } from "../common.ts";
+import { getSourceLanguage, getStringVariables, type ProcessorOptions, withCapitalizeOption } from "../common.ts";
 
 const VOWEL_START = /^[aeioué]/i;
 const ACRONYM = /^[A-Z]+$/;

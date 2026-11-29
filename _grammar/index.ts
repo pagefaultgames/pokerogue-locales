@@ -1,4 +1,4 @@
-import { capitalizeFormatter, fullwidthFormatter, type GrammarModule } from "#grammar/common";
+import { capitalizeFormatter, fullwidthFormatter, type GrammarModule } from "./common.ts";
 
 export const GRAMMAR_MODULES = Object.values(
   import.meta.glob<GrammarModule>("./languages/*.ts", {

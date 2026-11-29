@@ -1,5 +1,3 @@
-import type { PostProcessorModule } from "i18next";
-
 // Protected text spans
 export type ProtectedSpan = readonly [start: number, end: number];
 
@@ -56,6 +54,17 @@ export type FormatterOptions = {
 };
 
 export type GrammarFormatter = (value: unknown, lng?: string, options?: FormatterOptions) => string;
+
+export interface PostProcessorModule {
+  name: string;
+  type: "postProcessor";
+  process(
+    value: string,
+    key: string | string[],
+    options: ProcessorOptions | undefined,
+    translator: { language?: string },
+  ): string;
+}
 
 export const capitalizeFormatter: GrammarFormatter = value => capitalizeFirst(String(value));
 
