@@ -77,7 +77,7 @@
   },
   "bind": {
     "name": "Hårdbinding",
-    "effect": "Motståndaren binds och kläms hårt av långa kroppsdelar eller tentakler. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "effect": "Motståndaren binds och kläms hårt av långa kroppsdelar eller tentakler. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid."
   },
   "slam": {
     "name": "Storsmäll",
@@ -137,7 +137,7 @@
   },
   "wrap": {
     "name": "Invirande",
-    "effect": "Långa kroppsdelar, rankor eller dylikt virar in och klämmer motståndaren. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "effect": "Långa kroppsdelar, rankor eller dylikt virar in och klämmer motståndaren. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid."
   },
   "takeDown": {
     "name": "Helkroppstackling",
@@ -329,7 +329,7 @@
   },
   "fireSpin": {
     "name": "Eldvirvel",
-    "effect": "Motståndaren fångas i en våldsam virvel av eld. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "effect": "Motståndaren fångas i en våldsam virvel av eld. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid."
   },
   "thunderShock": {
     "name": "Åskstöt",
@@ -357,7 +357,7 @@
   },
   "fissure": {
     "name": "Jordklyvare",
-    "effect": "Utföraren klyver marken under motståndarens fötter itu. Motståndaren (om det inte är en Boss) svimmar genast vid träff; en stjärnsmäll. Teknikens träffsäkerhet är oföränderligt 30%."
+    "effect": "Utföraren klyver marken under motståndarens fötter itu. Motståndaren (om den inte är en Boss) svimmar genast vid träff; en stjärnsmäll. Teknikens träffsäkerhet är oföränderligt 30%, och kan träffa de som är under jord p.g.a. Grävning."
   },
   "dig": {
     "name": "Grävning",
@@ -509,7 +509,7 @@
   },
   "clamp": {
     "name": "Skalkläm",
-    "effect": "Motståndaren kläms av ett tjockt, hårt skal. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "effect": "Motståndaren kläms av ett tjockt, hårt skal. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Motståndaren kan inte fly eller bytas av under denna tid."
   },
   "swift": {
     "name": "Stjärnskott",
@@ -997,7 +997,7 @@
   },
   "whirlpool": {
     "name": "Virvelström",
-    "effect": "Motståndaren fångas i en våldsam strömvirvel. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Teknikens kraft fördubblas mot motståndare som är under vatten p.g.a. Dyk."
+    "effect": "Motståndaren fångas i en våldsam strömvirvel. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid. Teknikens kraft fördubblas mot motståndare som är under vatten p.g.a. Dyk."
   },
   "beatUp": {
     "name": "Gängattack",
@@ -1309,7 +1309,7 @@
   },
   "sandTomb": {
     "name": "Virvelsandfälla",
-    "effect": "Motståndaren fångas i en våldsam sandvirvel. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "effect": "Motståndaren fångas i en våldsam sandvirvel. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid."
   },
   "sheerCold": {
     "name": "Noll Kelvin",
@@ -1541,7 +1541,7 @@
   },
   "punishment": {
     "name": "Avhyvling",
-    "effect": "Teknikens kraft ökar med 20 för varje steg som motståndarens förmågor har ökat med."
+    "effect": "Teknikens kraft börjar vid 60 och ökar med 20 för varje steg som motståndarens förmågor har ökat med, upp till max. 200."
   },
   "lastResort": {
     "name": "Sista trumfen",
@@ -1849,7 +1849,7 @@
   },
   "magmaStorm": {
     "name": "Magmastorm",
-    "effect": "Motståndaren fångas i en malström av eld. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "effect": "Motståndaren fångas i en malström av eld. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid."
   },
   "darkVoid": {
     "name": "Mörkt tomrum",
@@ -2025,7 +2025,7 @@
   },
   "skyDrop": {
     "name": "Fritt fall",
-    "effect": "Utföraren lyfter en motståndare upp i luften för att sedan släppa den följande omgång. Motståndaren kan inte attackera medan den är i luften."
+    "effect": "Utföraren lyfter en motståndare upp i luften för att sedan släppa den följande omgång. Motståndaren kan inte attackera medan den är i luften. Tekniken misslyckas om motståndaren väger 200 kg eller mer."
   },
   "shiftGear": {
     "name": "Uppväxling",
@@ -2145,7 +2145,7 @@
   },
   "steamroller": {
     "name": "Ångvältmosare",
-    "effect": "Utföraren rullar över motståndaren som en ångvält. 30% chans att få motståndaren att rygga tillbaka."
+    "effect": "Utföraren rullar över motståndaren som en ångvält. 30% chans att få motståndaren att rygga tillbaka.  Om motståndaren har utfört Krympning fördubblas teknikens kraft och den missar aldrig."
   },
   "cottonGuard": {
     "name": "Bomullsrustning",
@@ -3112,8 +3112,8 @@
     "effect": "Utföraren spelar på sin trumma och kontrollerar trummans rötter för att attackera motståndaren. Detta sänker också motståndarens snabbhet."
   },
   "snapTrap": {
-    "name": "Fällsax",
-    "effect": "Motståndaren fångas i en smärtsam fälla. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "name": "Saxfälla",
+    "effect": "Motståndaren fångas i en smärtsam fälla. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid."
   },
   "pyroBall": {
     "name": "Flamboll",
@@ -3273,7 +3273,7 @@
   },
   "thunderCage": {
     "name": "Blixtbur",
-    "effect": "Motståndaren fångas i en bur av sprakande el. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut."
+    "effect": "Motståndaren fångas i en bur av sprakande el. Under 4-5 omgångar tar den 1/8 av sin max. HP i skada varje omgångslut. Den kan inte fly eller bytas av under denna tid."
   },
   "dragonEnergy": {
     "name": "Drakenergi",
@@ -3449,7 +3449,7 @@
   },
   "gMaxStunShock": {
     "name": "G-maxad giftchock",
-    "effect": "En eltypattack som en G-maxad Toxtricity använder. Den förgifter eller förlamar motståndarna."
+    "effect": "En eltypattack som en G-maxad Toxtricity använder. Den förgiftar eller förlamar motståndarna."
   },
   "gMaxFinale": {
     "name": "G-maxat gott slut",
@@ -3469,7 +3469,7 @@
   },
   "gMaxSandblast": {
     "name": "G-maxad granitgruva",
-    "effect": "En jordtypattack som en G-maxad Sandaconda utför. Motståndarna rivs av virvlande grus. Under 4-5 omgångar tar de 1/8 av deras max. HP i skada varje omgångslut."
+    "effect": "En jordtypattack som en G-maxad Sandaconda utför. Motståndarna rivs av virvlande grus. Under 4-5 omgångar tar de 1/8 av deras max. HP i skada varje omgångslut. De kan inte fly eller bytas av under denna tid."
   },
   "gMaxSnooze": {
     "name": "G-maxad gäspning",
@@ -3501,7 +3501,7 @@
   },
   "gMaxCentiferno": {
     "name": "G-maxad grymbrand",
-    "effect": "En eldtypattack som en G-maxad Centiskorch Motståndarna fångas i lågor. Under 4-5 omgångar tar de 1/8 av sina max. HP i skada varje omgångslut."
+    "effect": "En eldtypattack som en G-maxad Centiskorch Motståndarna fångas i lågor. Under 4-5 omgångar tar de 1/8 av sina max. HP i skada varje omgångslut. De kan inte fly eller bytas av under denna tid."
   },
   "gMaxVineLash": {
     "name": "G-maxad gräspiska",
@@ -3761,7 +3761,7 @@
   },
   "burningBulwark": {
     "name": "Brinnande bålverk",
-    "effect": "Utförarens intensivt heta kropp skyddar den helt från attacker. Anfallare som gör fysisk kontakt orsakas dessutom brännskador."
+    "effect": "Utförarens intensivt heta kropp skyddar den helt från attacker. Anfallare som gör fysisk kontakt orsakas dessutom brännskador. Efter varje fortlöpande utförande blir sannolikheten att lyckas med tekniken bara 1/3 av sannolikheten innan."
   },
   "thunderclap": {
     "name": "Åskvigg",

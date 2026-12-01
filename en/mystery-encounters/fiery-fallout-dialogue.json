@@ -11,9 +11,10 @@
     },
     "2": {
       "label": "Hunker Down",
-      "tooltip": "(-) Suffer the effects of the weather\n(?) Affects One Pokémon’s Ability",
+      "tooltip": "(-) Suffer the effects of the weather\n(?) May affect one Pokémon’s Ability",
       "selected": "The weather effects cause significant\nharm as you struggle to find shelter!$Your party takes 20% Max HP damage!",
-      "targetBurned": "Your {{burnedPokemon}} also became burned!$However, enduring the harsh conditions changed {{burnedPokemon}}’s ability to {{abilityName}}!"
+      "targetBurned": "Your {{burnedPokemon}} also became burned!$However, enduring the harsh conditions changed {{burnedPokemon}}’s ability to {{abilityName}}!",
+      "noneBurned": "Luckily, the harsh conditions didn’t leave any lasting effects on your party."
     },
     "3": {
       "label": "Your Fire Resistant Pokémon Help",

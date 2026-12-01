@@ -1,5 +1,5 @@
 {
-  "include": ["**/*.mts", ".github/**/*.mts"],
+  "include": ["**/*.mts", ".github/**/*.mts", "_grammar/languages/*.ts"],
   "compilerOptions": {
     "module": "nodenext",
     "target": "esnext",
