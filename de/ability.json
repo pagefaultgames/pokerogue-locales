@@ -544,7 +544,8 @@
     "description": "Bei vollen KP wird der erlittene Schaden des Pokémon gesenkt."
   },
   "toxicBoost": {
-    "name": "Giftwahn"
+    "name": "Giftwahn",
+    "description": "Die Stärke seiner physischen Attacken wird verdoppelt, wenn das Pokémon vergiftet wurde."
   },
   "flareBoost": {
     "name": "Hitzewahn",
@@ -964,7 +965,7 @@
   },
   "stalwart": {
     "name": "Stahlrückgrat",
-    "description": ""
+    "description": "Das Pokémon ignoriert die Effekte von Fähigkeiten und Attacken, die Attacken umleiten. Außerdem ignoriert es beim Einsatz von Attacken die Effekte von Delegator von Zielen."
   },
   "steamEngine": {
     "name": "Dampfantrieb",
@@ -1265,5 +1266,9 @@
   "auraGuard": {
     "name": "Aura-Abwehr",
     "description": "Der Schaden, den das Pokémon durch Kontaktattacken erleidet, wird halbiert."
+  },
+  "specialOrder": {
+    "name": "Spezialqualität",
+    "description": "Bei Kampfantritt wird der Spezial-Angriff des Pokémon um 1 Stufe erhöht."
   }
 }
