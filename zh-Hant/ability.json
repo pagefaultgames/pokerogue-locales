@@ -545,7 +545,7 @@
   },
   "toxicBoost": {
     "name": "中毒激升",
-    "description": "變為中毒狀態時，物理招式的威力\n會提高５０％。"
+    "description": "中毒、劇毒狀態時，\n物理招式威力會變為２倍。"
   },
   "flareBoost": {
     "name": "受熱激升",
@@ -1266,5 +1266,9 @@
   "auraGuard": {
     "name": "波導防護",
     "description": "因接觸類招式而受到的傷害會減半。"
+  },
+  "specialOrder": {
+    "name": "特級",
+    "description": "出場時，特攻會提高１階。"
   }
 }
