@@ -15,7 +15,7 @@
       }
     },
     "PokemonHpRestoreModifierType": {
-      "description": "Restaure {{restorePoints}} PV ou {{restorePercent}}% des PV max d’un Pokémon, en fonction duquel des deux est le plus élevé.",
+      "description": "Restaure {{restorePoints}} PV ou {{restorePercent}}% des PV max d’un Pokémon, en fonction de quelle valeur est la plus élevée.",
       "extra": {
         "fully": "Restaure tous les PV d’un Pokémon.",
         "fullyWithStatus": "Restaure tous les PV d’un Pokémon et soigne tous ses problèmes de statut."
@@ -87,10 +87,10 @@
       }
     },
     "ExpBoosterModifierType": {
-      "description": "Augmente de {{boostPercent}}% le gain de Points d’Exp."
+      "description": "Augmente de {{boostPercent}}% le gain de Points d’Expérience."
     },
     "PokemonExpBoosterModifierType": {
-      "description": "Augmente de {{boostPercent}}% le gain de Points d’Exp du porteur."
+      "description": "Augmente de {{boostPercent}}% le gain de Points d’Expérience du porteur."
     },
     "PokemonFriendshipBoosterModifierType": {
       "description": "Augmente le gain de bonheur de 50%."
@@ -224,11 +224,11 @@
     },
     "EXP_SHARE": {
       "name": "Multi Exp",
-      "description": "Tout Pokémon de l’équipe n’ayant pas participé au combat reçoit 20% des Points d’Exp d’un participant."
+      "description": "Tout Pokémon de l’équipe n’ayant pas participé au combat reçoit 20% des Points d’Expérience d’un participant."
     },
     "EXP_BALANCE": {
       "name": "Équilibr’Exp",
-      "description": "Équilibre les Points d’Exp à l’avantage des membres de l’équipe aux plus bas niveaux."
+      "description": "Équilibre les Points d’Expérience à l’avantage des membres de l’équipe aux plus bas niveaux."
     },
     "OVAL_CHARM": {
       "name": "Charme Ovale",
