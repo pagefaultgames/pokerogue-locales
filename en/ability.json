@@ -61,7 +61,7 @@
   },
   "colorChange": {
     "name": "Color Change",
-    "description": "The Pokémon’s type becomes the type of the move used on it."
+    "description": "The Pokémon becomes the same type as the move that it took damage from."
   },
   "immunity": {
     "name": "Immunity",
@@ -333,7 +333,7 @@
   },
   "unburden": {
     "name": "Unburden",
-    "description": "Doubles the Pokémon’s Speed stat when its held item is consumed or lost."
+    "description": "Doubles the Pokémon’s Speed stat when a held item is used up or lost. If the Pokémon switches out of battle, its doubled Speed stat returns to its usual value."
   },
   "heatproof": {
     "name": "Heatproof",
@@ -445,7 +445,7 @@
   },
   "slowStart": {
     "name": "Slow Start",
-    "description": "For five turns, the Pokémon’s Attack and Speed stats are halved."
+    "description": "Halves the Pokémon’s Attack and Speed stats for 5 turns when the Pokémon enters a battle."
   },
   "scrappy": {
     "name": "Scrappy",
@@ -545,7 +545,7 @@
   },
   "toxicBoost": {
     "name": "Toxic Boost",
-    "description": "When the Pokémon is poisoned or badly poisoned, the power of its physical moves is boosted by 50%."
+    "description": "Doubles the power of the Pokémon’s physical moves if the Pokémon is poisoned or badly poisoned."
   },
   "flareBoost": {
     "name": "Flare Boost",
@@ -777,7 +777,7 @@
   },
   "waterCompaction": {
     "name": "Water Compaction",
-    "description": "Boosts the Defense stat sharply when the Pokémon is hit by a Water-type move."
+    "description": "When the Pokémon takes damage from a Water-type move, its Defense stat is sharply boosted."
   },
   "merciless": {
     "name": "Merciless",
@@ -789,7 +789,7 @@
   },
   "stakeout": {
     "name": "Stakeout",
-    "description": "Doubles the damage dealt to a target that has just switched into battle."
+    "description": "Doubles the power of the Pokémon’s moves when it attacks targets that have just switched into battle."
   },
   "waterBubble": {
     "name": "Water Bubble",
@@ -837,7 +837,7 @@
   },
   "battleBond": {
     "name": "Battle Bond",
-    "description": "Once per switch-in when the Pokémon knocks out a target, its Attack, Sp. Atk, and Speed stats are boosted. If a Greninja has this ability, it instead transforms into Ash-Greninja whenever it knocks out a target."
+    "description": "When the Pokémon knocks out a target with an attack, its Attack, Sp. Atk, and Speed stats are boosted. This ability is triggered only once per battle. Greninja with this ability will instead transform into Ash-Greninja after knocking out a target."
   },
   "powerConstruct": {
     "name": "Power Construct",
@@ -885,11 +885,11 @@
   },
   "receiver": {
     "name": "Receiver",
-    "description": "The Pokémon changes its Ability to match that of a defeated ally in a Double Battle."
+    "description": "When an ally on the field is defeated, the Pokémon changes its Ability to match that of its ally."
   },
   "powerOfAlchemy": {
     "name": "Power of Alchemy",
-    "description": "The Pokémon changes its Ability to match that of a defeated ally in a Double Battle."
+    "description": "When an ally on the field is defeated, the Pokémon changes its Ability to match that of its ally."
   },
   "beastBoost": {
     "name": "Beast Boost",
