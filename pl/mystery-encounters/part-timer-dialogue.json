@@ -1,0 +1,27 @@
+{
+  "speaker": "Pracownik",
+  "introDialogue": "Wyglądasz na kogoś, kto posiada mnóstwo silnych Pokémonów! Jeśli chcesz zarobić, to mamy dla ciebie trochę dorywczej roboty!",
+  "introDialogue_female": "Wyglądasz na kogoś, kto posiada mnóstwo silnych Pokémonów! Jeśli chcesz zarobić, to mamy dla ciebie trochę dorywczej roboty!",
+  "title": "Na Pół Etatu",
+  "description": "Wygląda na to, że jest tu dużo do zrobienia. W zależności od posiadanych Pokémonów i ich umiejętności, możesz zarobić mniej lub więcej pieniędzy.",
+  "query": "Którą pracę wybierasz?",
+  "invalidSelection": "Ten Pokémon nie jest zdatny do pracy!",
+  "option": {
+    "1": {
+      "label": "Kurier",
+      "tooltip": "(-) Pokémon korzysta ze swojej Szybkości\n(+) Zarobisz @[MONEY]{Money}",
+      "selected": "{{selectedPokemon}} pracuje dostarczając przesyłki."
+    },
+    "2": {
+      "label": "Magazynier",
+      "tooltip": "(-) Pokémon korzysta ze swojej Siły i Wytrzymałości\n(+) Zarobisz @[MONEY]{Money}"
+    },
+    "3": {
+      "label": "Sprzedawca",
+      "tooltip": "(-) {{option3PrimaryName}} korzysta z ataku {{option3PrimaryMove}}\n(+) Zarobisz @[MONEY]{Money}",
+      "disabledTooltip": "Pokémon musi znać określone ataki, by wykonywać tę pracę."
+    }
+  },
+  "jobCompleteGood": "Dzięki za pomoc!\n{{selectedPokemon}} był wspaniałym współpracownikiem! Oto twoja zapłata.",
+  "pokemonTired": "{{selectedPokemon}} pada z nóg!\nPM wszystkich jego ruchów zmalała o 2!"
+}
