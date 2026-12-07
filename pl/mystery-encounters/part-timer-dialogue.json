@@ -19,9 +19,12 @@
     "3": {
       "label": "Sprzedawca",
       "tooltip": "(-) {{option3PrimaryName}} korzysta z ataku {{option3PrimaryMove}}\n(+) Zarobisz @[MONEY]{Money}",
-      "disabledTooltip": "Pokémon musi znać określone ataki, by wykonywać tę pracę."
+      "disabledTooltip": "Pokémon musi znać określone ataki, by wykonywać tę pracę.",
+      "selected": "{{option3PrimaryName}} spędził cały dzień próbując przyciągnąć klientów, używając ataku {{option3PrimaryMove}}!"
     }
   },
   "jobCompleteGood": "Dzięki za pomoc!\n{{selectedPokemon}} był wspaniałym współpracownikiem! Oto twoja zapłata.",
-  "pokemonTired": "{{selectedPokemon}} pada z nóg!\nPM wszystkich jego ruchów zmalała o 2!"
+  "jobCompleteBad": "{{selectedPokemon}} okazał się bardzo pomocny!$Tutaj jest twoja zapłata za dzisiaj.",
+  "pokemonTired": "{{selectedPokemon}} pada z nóg!\nPM wszystkich jego ruchów zmalała o 2!",
+  "outro": "Wpadnij jeszcze kiedyś! Pomoc jest zawsze mile widziana!"
 }
