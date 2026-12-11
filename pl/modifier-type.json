@@ -40,10 +40,13 @@
       }
     },
     "PokemonPpUpModifierType": {
-      "description": "Permanentnie zwiększa PM ruchu jednego Pokémon’a o {{upPoints}} za każde 5 maksymalnych PM (maksymalnie 3)."
+      "description": "Permanentnie zwiększa PM ruchu jednego Pokémona o {{upPoints}} za każde 5 maksymalnych PM (maksymalnie 3)."
     },
     "PokemonNatureChangeModifierType": {
       "description": "Zmienia naturę Pokémona na: {{natureName}} i odblokowuje ją do użycia na starcie."
+    },
+    "DoubleBattleChanceBoosterModifierType": {
+      "description": "Czterokrotnie zwiększa szansę na podwójną bitwę. Działa na czas {{battleCount}} następnych bitew."
     },
     "TempStatStageBoosterModifierType": {
       "description": "{{stat}} wszystkich twoich Pokémonów wzrasta o {{amount}} na czas 5 bitew.",
@@ -54,11 +57,22 @@
     "PokemonLevelIncrementModifierType": {
       "description": "Podnosi poziom jednego Pokémona o {{levels}}."
     },
+    "AllPokemonLevelIncrementModifierType": {
+      "description": "Zwiększa poziom wszystkich członków drużyny o {{levels}}."
+    },
     "AllPokemonFullHpRestoreModifierType": {
       "description": "Odnawia 100% PŻ wszystkich Pokémonów."
     },
     "AllPokemonFullReviveModifierType": {
       "description": "Ożywia wszystkie znokautowane Pokémony, w pełni odnawiając ich PŻ."
+    },
+    "MoneyRewardModifierType": {
+      "description": "Dostarcza {{moneyMultiplier}} sumę pieniędzy ({{moneyAmount}}₽).",
+      "extra": {
+        "small": "małą",
+        "moderate": "umiarkowaną",
+        "large": "dużą"
+      }
     },
     "ExpBoosterModifierType": {
       "description": "Zwiększa przyrost doświadczenia o {{boostPercent}}%."
@@ -71,6 +85,19 @@
     },
     "TmModifierType": {
       "description": "Uczy Pokémona ataku {{moveName}}."
+    },
+    "EvolutionItemModifierType": {
+      "description": "Wywołuje ewolucję niektórych Pokémonów."
+    },
+    "FormChangeItemModifierType": {
+      "description": "Wywołuję zmianę formy niektórych Pokémonów."
+    },
+    "FusePokemonModifierType": {
+      "description": "Łączy dwa Pokémony (przenosi Zdolność, dzieli bazowe statystyki i łączy zestawy ataków)."
+    },
+    "TerastallizeModifierType": {
+      "name": "{{teraType}} Odłamek Terastalizujący",
+      "description": "Zmienia Tera typ Pokémona na {{teraType}}."
     },
     "MAP": {
       "name": "Mapa",
@@ -85,6 +112,9 @@
     "HYPER_POTION": {
       "name": "Hiper Lekarstwo"
     },
+    "SACRED_ASH": {
+      "name": "Święty Proch"
+    },
     "WHITE_HERB": {
       "name": "Białe Ziele"
     },
@@ -94,17 +124,27 @@
     "PP_MAX": {
       "name": "PM Maks"
     },
+    "GOLDEN_EGG": {
+      "name": "Złote Jajko"
+    },
     "LEEK": {
       "name": "Por"
     },
     "EVIOLITE": {
       "name": "Ewolit"
     },
+    "SOUL_DEW": {
+      "name": "Rosa Duszy",
+      "description": "Zwiększa wpływ natury Pokémona na jego statystyki o 10% (Efekt kumulatywny)."
+    },
     "NUGGET": {
       "name": "Samorodek"
     },
     "BIG_NUGGET": {
       "name": "Duży Samorodek"
+    },
+    "KINGS_ROCK": {
+      "name": "Królewska Skała"
     },
     "LEFTOVERS": {
       "name": "Resztki",
@@ -123,6 +163,9 @@
     },
     "MINI_BLACK_HOLE": {
       "name": "Mała Czarna Dziura"
+    },
+    "GOLDEN_POKEBALL": {
+      "name": "Złoty Pokéball"
     }
   },
   "TempStatStageBoosterItem": {
@@ -138,7 +181,10 @@
     "black_belt": "Czarny Pas",
     "charcoal": "Węgiel Drzewny",
     "miracle_seed": "Cudowne Nasiono",
-    "magnet": "Magnes"
+    "magnet": "Magnes",
+    "twisted_spoon": "Wygięta Łyżka",
+    "dragon_fang": "Smoczy Kieł",
+    "black_glasses": "Ciemne Okulary"
   },
   "BaseStatBoosterItem": {
     "protein": "Białko",
@@ -147,11 +193,13 @@
     "zinc": "Cynk"
   },
   "EvolutionItem": {
+    "NONE": "Brak",
     "CRACKED_POT": "Pęknięty Imbryk",
     "UPGRADE": "Aktualizacja",
     "DRAGON_SCALE": "Smocza Łuska"
   },
   "FormChangeItem": {
+    "NONE": "Brak",
     "ABOMASITE": "Abomasnonit",
     "ABSOLITE": "Absolit",
     "AERODACTYLITE": "Aerodactylit",
@@ -246,6 +294,7 @@
     "TATSUGIRINITE": "Tatsugiryt",
     "GLIMMORANITE": "Glimmoranit",
     "RUSTED_SWORD": "Zardzewiały Miecz",
-    "RUSTED_SHIELD": "Zardzewiała Tarcza"
+    "RUSTED_SHIELD": "Zardzewiała Tarcza",
+    "ULTRANECROZIUM_Z": "Ultranecrozium Z"
   }
 }
