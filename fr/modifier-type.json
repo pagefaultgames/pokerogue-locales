@@ -50,7 +50,7 @@
       "description": "Quadruple les chances de tomber sur un combat double pendant {{battleCount}} combats."
     },
     "TempStatStageBoosterModifierType": {
-      "description": "Augmente {{amount}} {{stat}} de toute l’équipe pendant 5 combats.",
+      "description": "Augmente {{amount}} {{stat, fr_definite}} de toute l’équipe pendant 5 combats.",
       "extra": {
         "stage": "d’un cran",
         "percentage": "de 20%"
@@ -66,11 +66,11 @@
       "description": "Fait monter toute l’équipe de {{levels}} niveau·x."
     },
     "BaseStatBoosterModifierType": {
-      "description": "Augmente de 10% {{stat}} de base de son porteur. Plus les IV sont hauts, plus il peut en porter."
+      "description": "Augmente de 10% {{stat, fr_definite}} de base de son porteur. Plus les IV sont hauts, plus il peut en porter."
     },
     "PokemonBaseStatFlatModifierType": {
       "name": "Vieux Gâteau",
-      "description": "Augmente de {{statValue}} {{stats}} de base du porteur. Trouvé après un étrange rêve."
+      "description": "Augmente de {{statValue}} {{stats, fr_definite}} de base du porteur. Trouvé après un étrange rêve."
     },
     "AllPokemonFullHpRestoreModifierType": {
       "description": "Restaure tous les PV de toute l’équipe."
