@@ -25,12 +25,12 @@
     },
     "3": {
       "label": "Donner un objet Insecte",
-      "tooltip": "(-) Lui donner l’objet {{requiredBugItems}}\n(+) Recevez un objet en cadeau",
-      "disabledTooltip": "Vous avez besoin d’un objet {{requiredBugItems}} pour choisir cette option.",
+      "tooltip": "(-) Lui donner {{requiredBugItems, fr_indefinite}}\n(+) Recevez un objet en cadeau",
+      "disabledTooltip": "Vous avez besoin de {{requiredBugItems, fr_indefinite}} pour choisir cette option.",
       "selectPrompt": "Choisissez un objet à donner.",
       "invalidSelection": "Ce Pokémon ne porte pas ce genre d’objet.",
-      "selected": "Vous remettez l’objet {{selectedItem}}\nà la Dresseuse.",
-      "selectedDialogue": "Sérieux ? {{selectedItem}}, comme ça en cadeau ?\nC’est très généreux !$En guise de ma reconnaissance, laisse-moi aussi\nte faire un cadeau un peu spécial !$Il est dans ma famille depuis des générations, et ça me ferait plaisir de te l’offrir !"
+      "selected": "Vous remettez {{selectedItem, fr_definite}}\nà la Dresseuse.",
+      "selectedDialogue": "Sérieux ? {{selectedItem, fr_indefinite}}, comme ça en cadeau ?\nC’est très généreux !$En guise de ma reconnaissance, laisse-moi aussi\nte faire un cadeau un peu spécial !$Il est dans ma famille depuis des générations, et ça me ferait plaisir de te l’offrir !"
     }
   },
   "battleWon": "Tes connaissances et tes capacités ont si bien exploité nos faiblesses !$En remerciement de cette leçon, permets-moi\nd’apprendre une capacité Insecte à un de tes Pokémon !",
