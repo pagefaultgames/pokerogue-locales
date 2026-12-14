@@ -505,6 +505,14 @@ function agreeWithNoun(value: unknown, options?: FormatterOptions): string {
   return agreeFrenchWord(word, feminine, info.plural || shouldPluralize(options));
 }
 
+function agreeVerbWithNoun(value: unknown, options?: FormatterOptions): string {
+  const { singular, pluralForm } = options as (FormatterOptions & { singular?: string; pluralForm?: string }) ?? {};
+  if (!singular || !pluralForm) {
+    throw new Error("fr_verb requires both singular and pluralForm options");
+  }
+  return lookupNoun(String(value)).plural || shouldPluralize(options) ? pluralForm : singular;
+}
+
 export const FRENCH_ARTICLE_FORMATS: Readonly<Record<string, FrenchArticleForm>> = {
   fr_definite: "definite", //le; la; l’; les
   fr_indefinite: "indefinite", //un; une; des
@@ -528,6 +536,7 @@ export const GRAMMAR: GrammarModule = {
     fr_possessive: createFrenchArticleFormatter("possessive"),
     fr_demonstrative: createFrenchArticleFormatter("demonstrative"),
     fr_agree: withCapitalizeOption(agreeWithNoun),
+    fr_verb: withCapitalizeOption(agreeVerbWithNoun),
     fr_plural: withCapitalizeOption((value, options) =>
       shouldPluralize(options) ? pluralizeFrenchName(String(value)) : String(value),
     ),
