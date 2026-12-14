@@ -146,7 +146,9 @@ export function getSpanishNounCode(name: string): SpanishNounCode | undefined {
   return undefined;
 }
 
-function inferNounInfo(noun: string, options: FormatterOptions = {}): SpanishNounInfo {
+const SPANISH_PLURAL_RULES = new Intl.PluralRules("es");
+
+function inferNounInfo(noun: string, options: FormatterOptions = {}, useCount = false): SpanishNounInfo {
   const firstWord = noun.trim().split(/\s+/u)[0]?.toLocaleLowerCase("es") ?? "";
   const code = getSpanishNounCode(noun);
   const explicitGender = options.gender === "feminine" || options.gender === "masculine" ? options.gender : undefined;
@@ -159,9 +161,12 @@ function inferNounInfo(noun: string, options: FormatterOptions = {}): SpanishNou
   } else if (gender === undefined) {
     gender = feminineEnding ? "feminine" : "masculine";
   }
+  const count = (options as FormatterOptions & { count?: unknown }).count;
+  const countIsPlural =
+    useCount && typeof count === "number" && Number.isFinite(count) && SPANISH_PLURAL_RULES.select(count) !== "one";
   return {
     gender,
-    plural: options.plural === undefined ? Boolean(code?.endsWith("p")) : enabled(options.plural),
+    plural: options.plural === undefined ? Boolean(code?.endsWith("p")) || countIsPlural : enabled(options.plural),
     stressedA: options.stressedA === undefined ? code === "fa" : enabled(options.stressedA),
   };
 }
@@ -208,6 +213,55 @@ function createSpanishArticleFormatter(form: SpanishArticleForm) {
   );
 }
 
+const SPANISH_PLURAL_FORMS: ReadonlyMap<string, string> = new Map([
+  ["Poción", "Pociones"],
+  ["Superpoción", "Superpociones"],
+  ["Hiperpoción", "Hiperpociones"],
+  ["Poción Máxima", "Pociones Máximas"],
+  ["Carameloraro", "Carameloraros"],
+  ["Caramelorarísimo", "Caramelorarísimos"],
+  ["Caramelo Raro", "Caramelos Raros"],
+  ["Huevo Dorado", "Huevos Dorados"],
+  ["Huevo Suerte", "Huevos Suerte"],
+]);
+
+function pluralizeSpanishName(value: unknown, options?: FormatterOptions): string {
+  const noun = String(value);
+  return inferNounInfo(noun, options, true).plural ? (SPANISH_PLURAL_FORMS.get(noun) ?? noun) : noun;
+}
+
+function agreeSpanishWords(value: unknown, options?: FormatterOptions): string {
+  const word = (options as (FormatterOptions & { word?: string }) | undefined)?.word;
+  if (!word) {
+    throw new Error("es_agree requires a word option");
+  }
+  const { gender, plural } = inferNounInfo(String(value), options, true);
+  return word.replace(/\S+/gu, part => {
+    const feminine = gender === "feminine" && /o$/u.test(part) ? `${part.slice(0, -1)}a` : part;
+    return plural && /[aeo]$/u.test(feminine) ? `${feminine}s` : feminine;
+  });
+}
+
+function agreeSpanishVerb(value: unknown, options?: FormatterOptions): string {
+  const { singular, pluralForm } =
+    (options as (FormatterOptions & { singular?: string; pluralForm?: string }) | undefined) ?? {};
+  if (!singular || !pluralForm) {
+    throw new Error("es_verb requires both singular and pluralForm options");
+  }
+  return inferNounInfo(String(value), options, true).plural ? pluralForm : singular;
+}
+
+function withSpanishPossessive(noun: string, options?: FormatterOptions): string {
+  const { plural } = inferNounInfo(noun, options);
+  return `${plural ? "sus" : "su"} ${noun}`;
+}
+
+function withSpanishDemonstrative(noun: string, options?: FormatterOptions): string {
+  const { gender, plural } = inferNounInfo(noun, options);
+  const demonstrative = gender === "feminine" ? (plural ? "estas" : "esta") : plural ? "estos" : "este";
+  return `${demonstrative} ${noun}`;
+}
+
 export const GRAMMAR: GrammarModule = {
   postProcessors: [new SpanishContractionProcessor()],
   formatters: {
@@ -215,5 +269,10 @@ export const GRAMMAR: GrammarModule = {
     es_indefinite: createSpanishArticleFormatter("indefinite"),
     es_a: createSpanishArticleFormatter("a"),
     es_de: createSpanishArticleFormatter("de"),
+    es_possessive: withCapitalizeOption((value, options) => withSpanishPossessive(String(value), options)),
+    es_demonstrative: withCapitalizeOption((value, options) => withSpanishDemonstrative(String(value), options)),
+    es_plural: withCapitalizeOption(pluralizeSpanishName),
+    es_agree: withCapitalizeOption(agreeSpanishWords),
+    es_verb: withCapitalizeOption(agreeSpanishVerb),
   },
 };

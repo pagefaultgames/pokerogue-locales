@@ -198,7 +198,13 @@ function hasVowelStart(noun: string): boolean {
   return ITALIAN_VOWEL_START.test(firstPart) && !ITALIAN_NO_ELISION_STEMS.some(stem => firstPart.startsWith(stem));
 }
 
-function resolveItalianNounInfo(noun: string, options: FormatterOptions = {}): ItalianNounInfo {
+const ITALIAN_PLURAL_RULES = new Intl.PluralRules("it");
+
+function resolveItalianNounInfo(
+  noun: string,
+  options: FormatterOptions = {},
+  useCount = false,
+): ItalianNounInfo {
   const code = getItalianNounCode(noun);
   const firstWord = noun.trim().split(/\s+/u)[0]?.toLocaleLowerCase("it") ?? "";
   let gender: ItalianNounInfo["gender"] = "masculine";
@@ -209,8 +215,12 @@ function resolveItalianNounInfo(noun: string, options: FormatterOptions = {}): I
   } else if (!code && /a$/u.test(firstWord)) {
     gender = "feminine";
   }
-  const plural =
-    options.plural === undefined ? Boolean(code?.endsWith("p")) : options.plural === true || options.plural === "true";
+  const count = (options as FormatterOptions & { count?: unknown }).count;
+  const countIsPlural =
+    useCount && typeof count === "number" && Number.isFinite(count) && ITALIAN_PLURAL_RULES.select(count) !== "one";
+  const plural = options.plural === undefined
+    ? Boolean(code?.endsWith("p")) || countIsPlural
+    : options.plural === true || options.plural === "true";
   return { gender, plural };
 }
 
@@ -268,12 +278,48 @@ export function createItalianArticleFormatter(form: ItalianArticleForm) {
   );
 }
 
+function withItalianPossessive(value: string, form: "definite" | "di" | "a", options: FormatterOptions = {}): string {
+  const isStats = toItalianNounKey(value) === "le statistiche";
+  const noun = isStats ? value.trim().slice(3) : value;
+  const { gender, plural } = resolveItalianNounInfo(noun, isStats ? { gender: "feminine", plural: true, ...options } : options);
+  const possessive = plural ? (gender === "feminine" ? "sue" : "suoi") : gender === "feminine" ? "sua" : "suo";
+  return withItalianArticle(`${possessive} ${noun}`, form, { gender, plural });
+}
+
+function withItalianDemonstrative(noun: string, options?: FormatterOptions): string {
+  const { gender, plural } = resolveItalianNounInfo(noun, options);
+  const demonstrative = plural
+    ? gender === "feminine" ? "queste" : "questi"
+    : hasVowelStart(noun) ? "quest’" : gender === "feminine" ? "questa" : "questo";
+  return `${demonstrative}${demonstrative.endsWith("’") ? "" : " "}${noun}`;
+}
+
+const ITALIAN_PLURAL_FORMS: ReadonlyMap<string, string> = new Map([
+  ["Pozione", "Pozioni"],
+  ["Superpozione", "Superpozioni"],
+  ["Iperpozione", "Iperpozioni"],
+  ["Pozione max", "Pozioni max"],
+  ["Caramella rara", "Caramelle rare"],
+  ["Caramella rarissima", "Caramelle rarissime"],
+  ["Uovo dorato", "Uova dorate"],
+  ["Evolcondensa", "Evolcondense"],
+  ["Revitalizzante", "Revitalizzanti"],
+]);
+
+function pluralizeItalianName(value: unknown, options?: FormatterOptions): string {
+  const noun = String(value);
+  if (!resolveItalianNounInfo(noun, options, true).plural) {
+    return noun;
+  }
+  return ITALIAN_PLURAL_FORMS.get(noun) ?? noun;
+}
+
 function agreeItalianWords(value: unknown, options?: FormatterOptions): string {
   const word = (options as (FormatterOptions & { word?: string }) | undefined)?.word;
   if (!word) {
     throw new Error("it_agree requires a word option");
   }
-  const { gender, plural } = resolveItalianNounInfo(String(value), options);
+  const { gender, plural } = resolveItalianNounInfo(String(value), options, true);
   return word.replace(/\S+/gu, part => {
     if (/o$/iu.test(part)) {
       return `${part.slice(0, -1)}${gender === "feminine" ? (plural ? "e" : "a") : plural ? "i" : "o"}`;
@@ -287,7 +333,7 @@ function agreeItalianVerb(value: unknown, options?: FormatterOptions): string {
   if (!singular || !pluralForm) {
     throw new Error("it_verb requires both singular and pluralForm options");
   }
-  return resolveItalianNounInfo(String(value), options).plural ? pluralForm : singular;
+  return resolveItalianNounInfo(String(value), options, true).plural ? pluralForm : singular;
 }
 
 export const GRAMMAR: GrammarModule = {
@@ -297,6 +343,11 @@ export const GRAMMAR: GrammarModule = {
     it_indefinite: createItalianArticleFormatter("indefinite"),
     it_di: createItalianArticleFormatter("di"),
     it_a: createItalianArticleFormatter("a"),
+    it_possessive: withCapitalizeOption((value, options) => withItalianPossessive(String(value), "definite", options)),
+    it_di_possessive: withCapitalizeOption((value, options) => withItalianPossessive(String(value), "di", options)),
+    it_a_possessive: withCapitalizeOption((value, options) => withItalianPossessive(String(value), "a", options)),
+    it_demonstrative: withCapitalizeOption((value, options) => withItalianDemonstrative(String(value), options)),
+    it_plural: withCapitalizeOption(pluralizeItalianName),
     it_agree: withCapitalizeOption(agreeItalianWords),
     it_verb: withCapitalizeOption(agreeItalianVerb),
   },
