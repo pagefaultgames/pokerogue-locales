@@ -118,7 +118,7 @@ const NOUN_LISTS: Readonly<Record<ItalianNounCode, string>> = {
     Baccambola, Baccamela, Paralisi
   `,
   mp: "Avanzi, Tesori, PS",
-  fp: "",
+  fp: "statistiche",
 };
 
 const HEAD_LISTS: Readonly<Record<"m" | "f", string>> = {
