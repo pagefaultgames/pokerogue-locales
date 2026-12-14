@@ -217,7 +217,7 @@ const NOUN_LISTS: Readonly<Record<FrenchNounCode, string>> = {
     Gracidée, Necroluna, Necrosol
   `,
   mp: "Restes, Trésors, Maxi Champis, PV",
-  fp: "Lunettes Noires, Rênes de l’Unité du Froid, Rênes de l’Unité d’Effroi",
+  fp: "Lunettes Noires, Rênes de l’Unité du Froid, Rênes de l’Unité d’Effroi, stats",
   mh: "",
   fh: "Heatranite",
 };
