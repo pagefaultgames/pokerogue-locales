@@ -287,10 +287,19 @@ function inferAdjectiveGender(word: string): PolishGender {
 
 export function selectPolishAgreement(forms: string, gender?: string, plural?: boolean | string): string {
   const alternatives = forms.split("|");
-  if (alternatives.length !== 4) {
+  if (alternatives.length !== 4 && alternatives.length !== 5) {
     return forms;
   }
   if (plural === true || plural === "true") {
+    if (alternatives.length === 5) {
+      if (gender === "masculine") {
+        return alternatives[3];
+      }
+      if (gender === "feminine" || gender === "neuter") {
+        return alternatives[4];
+      }
+      return forms;
+    }
     return alternatives[3];
   }
   let index = -1;
@@ -325,8 +334,8 @@ function inferSubjectAgreement(subject: string): PolishGender {
 }
 
 /**
- * Builds a past-tense verb agreeing with the subject: stem "chroni" gives chronił/chroniła/chroniło/chroniły.
- * `plural: true` gives the non-virile plural (-ły); add `gender: masculine` for the virile plural (-li).
+ * Builds a past-tense verb agreeing with the subject: stem "chroni" gives chronił/chroniła/chroniło/chronili/chroniły.
+ * `plural: true` gives the non-virile plural (-ły); add `gender: masculine` for virile or mixed groups (-li).
  */
 export function conjugatePolishPast(subject: string, stem: string, options: FormatterOptions = {}): string {
   if (!stem) {
