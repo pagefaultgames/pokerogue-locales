@@ -245,7 +245,7 @@
   },
   "ranger": {
     "encounter": {
-      "1": "Quando sono circondato dalla natura, tutto il resto smette di essere importante.",
+      "1": "Quando sono in mezzo alla natura, tutto il resto smette di essere importante.",
       "2": "Quando vivo senza natura nella mia vita, a volte sento che mi potrebbe venire un attacco di panico."
     },
     "victory": {
@@ -462,8 +462,8 @@
       "1": "Riecheggia, mia dolce melodia!\nLottate, miei cari Pokémon!",
       "2": "Ascolta la canzone dei miei Pokémon!",
       "3": "La mia esibizione dal vivo è aperta a tutti, e tu parteciperai!",
-      "3_female": "La mia esibizione dal vivo è aperta a tutti, e tu parteciperai!",
-      "4": "Ho una chitarra che non fa alcun suono!"
+      "4": "Ho una chitarra che non fa alcun suono!",
+      "3_female": "La mia esibizione dal vivo è aperta a tutti, e tu parteciperai!"
     },
     "victory": {
       "1": "Uhm… Forse più che farmi avanti avrei dovuto farmi da parte…",
@@ -632,7 +632,7 @@
   },
   "birdKeeperFemale": {
     "encounter": {
-      "1": "Sono arrivato a dorso del mio Pokémon uccello!",
+      "1": "Sono arrivata a dorso del mio Pokémon uccello!",
       "2": "Ho il vento a favore!",
       "3": "I miei Pokémon uccello vogliono divertirsi!"
     },
@@ -882,8 +882,8 @@
     "victory": {
       "1": "Hah hah… Uhn…hah hah…",
       "2": "Come previsto. Non previsto. Tu. Acquisizione bersaglio…completata.$Iniziando…esperimento. Tu. Per sempre. Aha… ♪",
-      "2_female": "Come previsto. Non previsto. Tu. Acquisizione bersaglio…completata.$Iniziando…esperimento. Tu. Per sempre. Aha… ♪",
-      "3": "Questo non era previsto. …Lo sapevo. Tu…sei interessante! …Haha. ♪"
+      "3": "Questo non era previsto. …Lo sapevo. Tu…sei interessante! …Haha. ♪",
+      "2_female": "Come previsto. Non previsto. Tu. Acquisizione bersaglio…completata.$Iniziando…esperimento. Tu. Per sempre. Aha… ♪"
     }
   },
   "shelly": {
@@ -972,7 +972,7 @@
       "1": "In quanto ricercatore, cerco la verità e il modo ideale in cui le cose dovrebbero essere. La forza latente dei Pokémon…$Qual è il modo migliore per tirarla fuori?$Se possibile, io vorrei che fosse coltivando la fiducia reciproca tra Allenatori e Pokémon, come è sempre stato.$Non vedo l’ora che tu mi dimostri che è così!",
       "2": "Quelli del Team Plasma dicono che bisognerebbe riconoscere le potenzialità dei Pokémon e liberarli dal giogo degli umani. Ma io non sono d’accordo.$Al contrario, dovremmo valorizzarli e spingerli a tirar fuori il loro potenziale!$E ora, lascia che verifichi di persona se sei un Allenatore capace di far emergere il potenziale dei Pokémon!",
       "2_female": "Quelli del Team Plasma dicono che bisognerebbe riconoscere le potenzialità dei Pokémon e liberarli dal giogo degli umani. Ma io non sono d’accordo.$Al contrario, dovremmo valorizzarli e spingerli a tirar fuori il loro potenziale!$E ora, lascia che verifichi di persona se sei un Allenatore capace di far emergere il potenziale dei Pokémon!",
-      "3": "Il mio desiderio è di sviluppare al massimo il potenziale dei Pokémon!$Per raggiungere questo scopo, sono disposto a usare qualsiasi mezzo!$Se questo significa che la forza deriva dal rapporto tra Pokémon e Allenatori, così sia!$Se significa che devi usare un approccio spietato, come quello del Team Plasma, e tirare fuori con la forza tutto il potenziale dei Pokémon…$Così sia! E sì, se l’intero mondo venisse distrutto come effetto collaterale, così sia…$Bene! Vediamo se hai la risposta che cerco! Fatti sotto!"
+      "3": "Il mio desiderio è di sviluppare al massimo il potenziale dei Pokémon!$Per raggiungere questo scopo, sono disposto a usare qualsiasi mezzo!$Se questo significa che la forza deriva dal rapporto tra Pokémon e Allenatori, così sia!$Se significa che devi usare un approccio spietato,\ncome quello del Team Plasma, e tirare fuori con$la forza tutto il potenziale dei Pokémon…$Così sia! E sì, se l’intero mondo venisse distrutto come effetto collaterale, così sia…$Bene! Vediamo se hai la risposta che cerco! Fatti sotto!"
     },
     "victory": {
       "1": "Ben fatto! Ho imparato molto da questa lotta!",
@@ -1210,8 +1210,8 @@
       "1": "Hmmph! Sei piuttosto forte. Devo riconoscerlo.",
       "1_female": "Hmmph! Sei piuttosto forte. Devo riconoscerlo.",
       "2": "Hmmph. Sei piuttosto forte. Ora capisco perché le mie Reclute hanno sprecato così tanto tempo lottando con dei ragazzini.",
-      "2_female": "Hmmph. Sei piuttosto forte. Ora capisco perché le mie Reclute hanno sprecato così tanto tempo lottando con dei ragazzini.",
-      "3": "Hmmph! Immagino che dovrò farmi andare giù questa sconfitta."
+      "3": "Hmmph! Immagino che dovrò farmi andare giù questa sconfitta.",
+      "2_female": "Hmmph. Sei piuttosto forte. Ora capisco perché le mie Reclute hanno sprecato così tanto tempo lottando con dei ragazzini."
     }
   },
   "macroGrunt": {
@@ -1235,13 +1235,13 @@
   "oleana": {
     "encounter": {
       "1": "Non lascerò che qualcuno interferisca con il piano del Presidente Rose!",
-      "2": "E così avete sconfitto tutti i membri dello staff speciale a cui avevo ordinato di fermarvi. Non mi sarei aspettata nulla di meno.",
+      "2": "E così avete sconfitto tutti i membri dello staff speciale a cui avevo ordinato di fermarvi.$Non mi sarei aspettata nulla di meno.",
       "3": "Per il presidente! Non perderò!"
     },
     "victory": {
       "1": "*sospiro* Non sono stata in grado di vincere… Olive…sei davvero una donna senza speranza.",
-      "2": "Arghhh! Questo è imperdonabile… A cosa stavo pensando… Nessun allenatore che è arrivato fin qui sarebbe stato arrendevole..",
-      "2_female": "Arghhh! Questo è imperdonabile… A cosa stavo pensando… Nessuna allenatrice che è arrivata fin qui sarebbe stata arrendevole..",
+      "2": "Arghhh! Questo è imperdonabile… A cosa stavo pensando…$Nessun Allenatore che è arrivato fin qui sarebbe stato arrendevole…",
+      "2_female": "Arghhh! Questo è imperdonabile… A cosa stavo pensando…$Nessuna Allenatrice che è arrivata fin qui sarebbe stata arrendevole…",
       "3": "*sospiro* Sono esausta capo…"
     }
   },

@@ -545,7 +545,7 @@
   },
   "toxicBoost": {
     "name": "Ímpetu Tóxico",
-    "description": "Aumenta un 50% la potencia de sus ataques físicos cuando está envenenado."
+    "description": "Duplica la potencia de los ataques físicos del Pokémon cuando está envenenado o gravemente envenenado."
   },
   "flareBoost": {
     "name": "Ímpetu Ardiente",
@@ -965,7 +965,7 @@
   },
   "stalwart": {
     "name": "Acérrimo",
-    "description": "Ignora los efectos de las habilidades o los movimientos que permiten a un Pokémon centrar la atención sobre sí."
+    "description": "Ignora los efectos de las habilidades o los movimientos que permiten a un Pokémon centrar la atención sobre sí. Cuando usa un movimiento, ignora los efectos del sustituto del objetivo."
   },
   "steamEngine": {
     "name": "Combustible",
@@ -1266,5 +1266,9 @@
   "auraGuard": {
     "name": "Aura Protectora",
     "description": "Reduce a la mitad el daño que el Pokémon recibe de movimientos de contacto."
+  },
+  "specialOrder": {
+    "name": "Comanda Especial",
+    "description": "Aumenta un nivel el Ataque Especial del Pokémon cuando entra en combate."
   }
 }

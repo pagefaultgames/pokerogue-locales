@@ -15,7 +15,7 @@
       }
     },
     "PokemonHpRestoreModifierType": {
-      "description": "Restaure {{restorePoints}} PV ou {{restorePercent}}% des PV max d’un Pokémon, en fonction duquel des deux est le plus élevé.",
+      "description": "Restaure {{restorePoints}} PV ou {{restorePercent}}% des PV max d’un Pokémon, en fonction de quelle valeur est la plus élevée.",
       "extra": {
         "fully": "Restaure tous les PV d’un Pokémon.",
         "fullyWithStatus": "Restaure tous les PV d’un Pokémon et soigne tous ses problèmes de statut."
@@ -50,7 +50,7 @@
       "description": "Quadruple les chances de tomber sur un combat double pendant {{battleCount}} combats."
     },
     "TempStatStageBoosterModifierType": {
-      "description": "Augmente {{amount}} {{stat}} de toute l’équipe pendant 5 combats.",
+      "description": "Augmente {{amount}} {{stat, fr_definite}} de toute l’équipe pendant 5 combats.",
       "extra": {
         "stage": "d’un cran",
         "percentage": "de 20%"
@@ -66,11 +66,11 @@
       "description": "Fait monter toute l’équipe de {{levels}} niveau·x."
     },
     "BaseStatBoosterModifierType": {
-      "description": "Augmente de 10% {{stat}} de base de son porteur. Plus les IV sont hauts, plus il peut en porter."
+      "description": "Augmente de 10% {{stat, fr_definite}} de base de son porteur. Plus les IV sont hauts, plus il peut en porter."
     },
     "PokemonBaseStatFlatModifierType": {
       "name": "Vieux Gâteau",
-      "description": "Augmente de {{statValue}} {{stats}} de base du porteur. Trouvé après un étrange rêve."
+      "description": "Augmente de {{statValue}} {{stats, fr_definite}} de base du porteur. Trouvé après un étrange rêve."
     },
     "AllPokemonFullHpRestoreModifierType": {
       "description": "Restaure tous les PV de toute l’équipe."
@@ -87,10 +87,10 @@
       }
     },
     "ExpBoosterModifierType": {
-      "description": "Augmente de {{boostPercent}}% le gain de Points d’Exp."
+      "description": "Augmente de {{boostPercent}}% le gain de Points d’Expérience."
     },
     "PokemonExpBoosterModifierType": {
-      "description": "Augmente de {{boostPercent}}% le gain de Points d’Exp du porteur."
+      "description": "Augmente de {{boostPercent}}% le gain de Points d’Expérience du porteur."
     },
     "PokemonFriendshipBoosterModifierType": {
       "description": "Augmente le gain de bonheur de 50%."
@@ -224,11 +224,11 @@
     },
     "EXP_SHARE": {
       "name": "Multi Exp",
-      "description": "Tout Pokémon de l’équipe n’ayant pas participé au combat reçoit 20% des Points d’Exp d’un participant."
+      "description": "Tout Pokémon de l’équipe n’ayant pas participé au combat reçoit 20% des Points d’Expérience d’un participant."
     },
     "EXP_BALANCE": {
       "name": "Équilibr’Exp",
-      "description": "Équilibre les Points d’Exp à l’avantage des membres de l’équipe aux plus bas niveaux."
+      "description": "Équilibre les Points d’Expérience à l’avantage des membres de l’équipe aux plus bas niveaux."
     },
     "OVAL_CHARM": {
       "name": "Charme Ovale",
@@ -259,7 +259,7 @@
     "DIRE_HIT": {
       "name": "Muscle +",
       "extra": {
-        "raises": "Taux de critique"
+        "raises": "taux de critique"
       }
     },
     "LEEK": {

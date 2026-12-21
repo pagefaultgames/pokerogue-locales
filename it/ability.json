@@ -545,7 +545,7 @@
   },
   "toxicBoost": {
     "name": "Velenimpeto",
-    "description": "Quando il Pokémon è avvelenato, la potenza delle sue mosse fisiche aumenta del 50%."
+    "description": "Raddoppia la potenza delle mosse fisiche se il Pokémon è avvelenato o iperavvelenato."
   },
   "flareBoost": {
     "name": "Bruciaimpeto",
@@ -965,7 +965,7 @@
   },
   "stalwart": {
     "name": "Volontà di Ferro",
-    "description": "Permette di ignorare gli effetti di mosse e abilità che attirano altre mosse."
+    "description": "Permette di ignorare gli effetti di mosse e abilità che attirano altre mosse. Il Pokémon ignora gli effetti dei sostituti del bersaglio."
   },
   "steamEngine": {
     "name": "Vapormacchina",
@@ -1266,5 +1266,9 @@
   "auraGuard": {
     "name": "Ondascudo",
     "description": "Dimezza i danni subiti dalle mosse da contatto."
+  },
+  "specialOrder": {
+    "name": "Primascelta",
+    "description": "Aumenta di 1 grado l’Attacco Speciale del Pokémon quando entra in campo."
   }
 }
