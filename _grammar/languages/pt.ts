@@ -122,7 +122,7 @@ const NOUN_LISTS: Readonly<Record<PortugueseNounCode, string>> = {
     Moedeira, Garra-Aperto, Eviolita, Concha-Sino
   `,
   mp: "Tesouros, PS",
-  fp: "Sobras, Lentes de Mira, Multi Lentes",
+  fp: "Sobras, Lentes de Mira, Multi Lentes, atributos",
 };
 
 const HEAD_LISTS: Readonly<Record<"m" | "f", string>> = {
