@@ -5,10 +5,10 @@
   "pokemonInstantReviveApply": "¡{{pokemonNameWithAffix, capitalize}} ha sido revivido gracias a su {{typeName}}!",
   "resetNegativeStatStageApply": "¡Las estadísticas bajadas de {{pokemonNameWithAffix}} fueron restauradas gracias a {{typeName}}!",
   "moneyInterestApply": "¡Recibiste intereses de {{moneyAmount}} ₽\ngracias a {{typeName}}!",
-  "turnHeldItemTransferApply": "¡{{pokemonNameWithAffix, capitalize}}’s {{itemName}} fue absorbido\npor {{pokemonName}}’s {{typeName}}!",
-  "contactHeldItemTransferApply": "¡{{pokemonNameWithAffix, capitalize}}’s {{itemName}} fue robado por {{pokemonName}}’s {{typeName}}!",
+  "turnHeldItemTransferApply": "¡{{itemName, es_definite, capitalize}} de {{pokemonNameWithAffix}} {{itemName, es_verb(singular: fue absorbido; pluralForm: fueron absorbidos)}} por {{typeName, es_definite}} de {{pokemonName}}}!",
+  "contactHeldItemTransferApply": "¡{{itemName, es_definite, capitalize}} de {{pokemonNameWithAffix}} {{itemName, es_verb(singular: fue robado; pluralForm: fueron robados)} por {{typeName, es_definite}} de {{pokemonName}}}!",
   "enemyTurnHealApply": "¡{{pokemonNameWithAffix, capitalize}}\nha recuperado algunos PS!",
-  "bypassSpeedChanceApply": "¡Gracias a su {{itemName}}, {{pokemonName}} puede tener prioridad!",
+  "bypassSpeedChanceApply": "¡Gracias a {{itemName, es_possessive}}, {{pokemonName}} puede tener prioridad!",
   "tier": {
     "common": "Común",
     "great": "Súper",

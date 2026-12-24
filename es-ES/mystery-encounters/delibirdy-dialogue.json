@@ -1,5 +1,3 @@
-
-
 {
   "intro": "¡Ha aparecido una bandada de {{delibirdName}}!",
   "title": "Pajarradas",
@@ -16,13 +14,13 @@
       "label": "Dar comida",
       "tooltip": "(-) Dar a los {{delibirdName}}s una Baya o Semilla milagro\n(+) Recibe un objeto de regalo",
       "selectPrompt": "Selecciona un objeto para dar.",
-      "selected": "Lanzas el {{chosenItem}} a los {{delibirdName}},\nque charlan emocionados entre ellos.$Se vuelven hacia ti y te dan un regalo alegremente."
+      "selected": "Lanzas {{chosenItem, es_definite}} a los {{delibirdName}},\nque charlan emocionados entre ellos.$Se vuelven hacia ti y te dan un regalo alegremente."
     },
     "3": {
       "label": "Dar objeto",
       "tooltip": "(-) Dar a los {{delibirdName}}s un objeto equipado\n(+) Recibe un objeto de regalo",
       "selectPrompt": "Selecciona un objeto para dar.",
-      "selected": "Lanzas el {{chosenItem}} a los {{delibirdName}},\nque charlan emocionados entre ellos.$Se vuelven hacia ti y te dan un regalo alegremente."
+      "selected": "Lanzas {{chosenItem, es_definite}} a los {{delibirdName}},\nque charlan emocionados entre ellos.$Se vuelven hacia ti y te dan un regalo alegremente."
     }
   },
   "outro": "La bandada de {{delibirdName}} se aleja felizmente a lo lejos. ¡Qué intercambio tan curioso!"
