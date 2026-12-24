@@ -142,6 +142,16 @@ function enabled(value: boolean | string | undefined): boolean {
   return value === true || value === "true";
 }
 
+function isPortuguesePlural(noun: string, options: FormatterOptions = {}, useCount = false): boolean {
+  if (options.plural !== undefined) {
+    return enabled(options.plural);
+  }
+  const code = getPortugueseNounCode(noun);
+  const count = (options as FormatterOptions & { count?: unknown }).count;
+  const countIsPlural = useCount && typeof count === "number" && Number.isFinite(count) && Math.abs(count) !== 1;
+  return Boolean(code?.endsWith("p")) || countIsPlural;
+}
+
 function toPortugueseNounKey(name: string): string {
   return name.trim().toLocaleLowerCase("pt").normalize("NFC").replace(/\s+/gu, " ");
 }
@@ -210,11 +220,9 @@ function inferPortugueseNounInfo(noun: string, options: FormatterOptions = {}, u
   if (options.gender === "feminine" || options.gender === "masculine") {
     gender = options.gender;
   }
-  const count = (options as FormatterOptions & { count?: unknown }).count;
-  const countIsPlural = useCount && typeof count === "number" && Number.isFinite(count) && Math.abs(count) !== 1;
   return {
     gender,
-    plural: options.plural === undefined ? Boolean(code?.endsWith("p")) || countIsPlural : enabled(options.plural),
+    plural: isPortuguesePlural(noun, options, useCount),
   };
 }
 
@@ -304,7 +312,7 @@ function agreePortugueseVerb(value: unknown, options?: FormatterOptions): string
   if (!singular || !pluralForm) {
     throw new Error("pt_verb requires both singular and pluralForm options");
   }
-  return inferPortugueseNounInfo(String(value), options, true).plural ? pluralForm : singular;
+  return isPortuguesePlural(String(value), options, true) ? pluralForm : singular;
 }
 
 function withPortuguesePossessive(noun: string, options?: FormatterOptions): string {
