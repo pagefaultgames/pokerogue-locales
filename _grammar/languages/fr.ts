@@ -335,6 +335,18 @@ export function withFrenchArticle(noun: string, form: FrenchArticleForm): string
   return `${(elides && vowelForm) || plainForm} ${noun}`;
 }
 
+function withFrenchPossessiveDeterminer(noun: string): string {
+  const { feminine, plural, elides } = lookupNoun(noun);
+  const forms = ARTICLE_FORMS.possessive;
+  if (plural) {
+    return forms.plural;
+  }
+  if (feminine && !elides) {
+    return forms.feminine;
+  }
+  return (elides && forms.vowelFeminine) || forms.masculine;
+}
+
 const AL_EXCEPTIONS = new Set(["bal", "festival", "carnaval", "chacal", "récital", "régal"]);
 
 export function pluralizeFrenchWord(word: string): string {
@@ -534,6 +546,7 @@ export const GRAMMAR: GrammarModule = {
     fr_de: createFrenchArticleFormatter("de"),
     fr_a: createFrenchArticleFormatter("a"),
     fr_possessive: createFrenchArticleFormatter("possessive"),
+    fr_possessive_det: withCapitalizeOption((value: unknown) => withFrenchPossessiveDeterminer(String(value))),
     fr_demonstrative: createFrenchArticleFormatter("demonstrative"),
     fr_agree: withCapitalizeOption(agreeWithNoun),
     fr_verb: withCapitalizeOption(agreeVerbWithNoun),
