@@ -30,7 +30,7 @@
   "postSummonAllyHeal": "¡{{pokemonNameWithAffix}} se ha bebido el té que ha preparado {{pokemonName}}!",
   "postSummonClearAllyStats": "¡Las características de {{pokemonNameWithAffix}} han vuelto a sus valores originales!",
   "postSummonTransform": "¡{{pokemonNameWithAffix}} se ha transformado en {{targetName}}!",
-  "protectStat": "¡{{abilityName}} de {{pokemonNameWithAffix}} evita que baje su {{statName}}!",
+  "protectStat": "¡{{abilityName}} de {{pokemonNameWithAffix}} evita que baje {{statName, es_possessive}}!",
   "statusEffectImmunityWithName": "¡{{abilityName}} de {{pokemonNameWithAffix}} evita {{statusEffectName}}!",
   "statusEffectImmunity": "¡{{abilityName}} de {{pokemonNameWithAffix}} evita los problemas de estado!",
   "battlerTagImmunity": "¡{{abilityName}} de {{pokemonNameWithAffix}} previene {{battlerTagName}}!",
@@ -60,9 +60,9 @@
   "postSummonAsOneGlastrier": "¡{{pokemonNameWithAffix}} tiene dos habilidades!",
   "postSummonAsOneSpectrier": "¡{{pokemonNameWithAffix}} tiene dos habilidades!",
   "postSummonZeroToHero": "¡{{pokemonNameWithAffix}} ha vuelto\ncon una transformación heroica!",
-  "postSummonVesselOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName}} de los demás Pokémon con Caldero Debacle!",
-  "postSummonSwordOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName}} de los demás Pokémon con Espada Debacle!",
-  "postSummonTabletsOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName}} de los demás Pokémon con Tablilla Debacle!",
-  "postSummonBeadsOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName}} de los demás Pokémon con Abalorio Debacle!",
+  "postSummonVesselOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName, es_definite}} de los demás Pokémon con Caldero Debacle!",
+  "postSummonSwordOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName, es_definite}} de los demás Pokémon con Espada Debacle!",
+  "postSummonTabletsOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName, es_definite}} de los demás Pokémon con Tablilla Debacle!",
+  "postSummonBeadsOfRuin": "¡{{pokemonNameWithAffix}} ha mermado {{statName, es_definite}} de los demás Pokémon con Abalorio Debacle!",
   "preventBerryUse": "¡{{pokemonNameWithAffix}} está muy nervioso y no puede comer bayas!"
 }
