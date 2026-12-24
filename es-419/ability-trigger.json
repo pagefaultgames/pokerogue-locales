@@ -30,7 +30,7 @@
   "postSummonAllyHeal": "¡{{pokemonNameWithAffix, capitalize}} se ha bebido el té que preparó {{pokemonName}}!",
   "postSummonClearAllyStats": "¡Las características de {{pokemonNameWithAffix}} volvieron a sus valores originales!",
   "postSummonTransform": "¡{{pokemonNameWithAffix, capitalize}} se transformó en {{targetName}}!",
-  "protectStat": "¡{{abilityName}} de {{pokemonNameWithAffix}}\nevita que base su{{statName}}!",
+  "protectStat": "¡{{abilityName}} de {{pokemonNameWithAffix}}\nevita que base {{statName, es_definite}}!",
   "statusEffectImmunityWithName": "¡{{abilityName}} de {{pokemonNameWithAffix}} \nevita {{statusEffectName}}!",
   "statusEffectImmunity": "¡{{abilityName}} de {{pokemonNameWithAffix}}\nevita los problemas de estado!",
   "battlerTagImmunity": "¡{{abilityName}} de {{pokemonNameWithAffix}}\npreviene {{battlerTagName}}!",
@@ -60,9 +60,9 @@
   "postSummonAsOneGlastrier": "¡{{pokemonNameWithAffix, capitalize}} tiene dos habilidades!",
   "postSummonAsOneSpectrier": "¡{{pokemonNameWithAffix, capitalize}} tiene dos habilidades!",
   "postSummonZeroToHero": "¡{{pokemonNameWithAffix, capitalize}} volvió\ncon una transformación heroica!",
-  "postSummonVesselOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName}} de los demás Pokémon con Caldero Debacle!",
-  "postSummonSwordOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName}} de los demás Pokémon con Espada Debacle!",
-  "postSummonTabletsOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName}} de los demás Pokémon con Tablilla Debacle!",
-  "postSummonBeadsOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName}} de los demás Pokémon con Cuenta Debacle!",
+  "postSummonVesselOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName, es_definite}} de los demás Pokémon con Caldero Debacle!",
+  "postSummonSwordOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName, es_definite}} de los demás Pokémon con Espada Debacle!",
+  "postSummonTabletsOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName, es_definite}} de los demás Pokémon con Tablilla Debacle!",
+  "postSummonBeadsOfRuin": "¡{{pokemonNameWithAffix, capitalize}} mermó {{statName, es_definite}} de los demás Pokémon con Cuenta Debacle!",
   "preventBerryUse": "¡{{pokemonNameWithAffix, capitalize}} está muy nervioso y no puede comer bayas!"
 }
