@@ -27,6 +27,6 @@
   },
   "pokemonTradeSelected": "{{tradedPokemon}} será enviado para {{tradeTrainerName}}.",
   "pokemonTradeGoodbye": "Adeus, {{tradedPokemon}}!",
-  "itemTradeSelected": "{{chosenItem}} será enviado para {{tradeTrainerName}}.$.@d{64}.@d{64}.@d{64}\n@s{level_up_fanfare}Troca concluída!$Você recebeu um {{itemName}} de {{tradeTrainerName}}!",
+  "itemTradeSelected": "{{chosenItem}} {{chosenItem, pt_verb(singular: será; pluralForm: serão)}} {{chosenItem, pt_agree(word: enviado)}} para {{tradeTrainerName}}.$.@d{64}.@d{64}.@d{64}\n@s{level_up_fanfare}Troca concluída!$Você recebeu {{itemName, pt_indefinite}} de {{tradeTrainerName}}!",
   "tradeReceived": "@s{evolution_fanfare}{{tradeTrainerName}} enviou um {{received}}!"
 }

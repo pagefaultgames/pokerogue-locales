@@ -26,11 +26,11 @@
     "3": {
       "label": "Presentear com um Item de Inseto",
       "tooltip": "(-) Dar ao treinador {{requiredBugItems, pt_indefinite}}\n(+) Receber um Item de Presente",
-      "disabledTooltip": "Você precisa ter um {{requiredBugItems, pt_indefinite}} para selecionar isso.",
+      "disabledTooltip": "Você precisa ter {{requiredBugItems, pt_indefinite}} para selecionar isso.",
       "selectPrompt": "Selecione um item para dar.",
       "invalidSelection": "Esse Pokémon não possui esse tipo de item.",
-      "selected": "Você entrega ao treinador um {{selectedItem}}.",
-      "selectedDialogue": "Uau! Um {{selectedItem}}, para mim?\nVocê não é tão ruim, garoto!$Como símbolo do meu apreço,\nquero que você receba este presente especial!$Ele foi passado por toda a minha família, e agora eu quero que você o tenha!"
+      "selected": "Você entrega ao treinador {{selectedItem, pt_indefinite}}.",
+      "selectedDialogue": "Uau! {{selectedItem, pt_indefinite, capitalize}}, para mim?\nVocê não é tão ruim, garoto!$Como símbolo do meu apreço,\nquero que você receba este presente especial!$Ele foi passado por toda a minha família, e agora eu quero que você o tenha!"
     }
   },
   "battleWon": "Seu conhecimento e habilidade foram perfeitos para explorar nossas fraquezas!$Em troca pela valiosa lição,\ndeixe-me ensinar a um dos seus Pokémon um Movimento de Tipo Inseto!",
