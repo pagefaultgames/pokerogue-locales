@@ -1,12 +1,12 @@
 {
   "ModifierType": {
     "AddPokeballModifierType": {
-      "name": "{{modifierCount}}×　{{pokeballName}}",
-      "description": "{{pokeballName}}を　{{modifierCount}}個　手に入れる　（所有：{{pokeballAmount}}）\n捕捉率：{{catchRate}}"
+      "name": "{{modifierCount, fullwidth}}×　{{pokeballName}}",
+      "description": "{{pokeballName}}を　{{modifierCount, fullwidth}}個　手に入れる　（所有：{{pokeballAmount}, fullwidth}）\n捕捉率：{{catchRate, fullwidth}}"
     },
     "AddVoucherModifierType": {
-      "name": "{{modifierCount}}×　{{voucherTypeName}}",
-      "description": "{{voucherTypeName}}を　{{modifierCount}}個　手に入れる"
+      "name": "{{modifierCount, fullwidth}}×　{{voucherTypeName}}",
+      "description": "{{voucherTypeName}}を　{{modifierCount, fullwidth}}個　手に入れる"
     },
     "PokemonHeldItemModifierType": {
       "extra": {
@@ -15,7 +15,7 @@
       }
     },
     "PokemonHpRestoreModifierType": {
-      "description": "ポケモン　一匹の　{{restorePoints}}ＨＰ、または　{{restorePercent}}%　のどちらか　高い方を　回復する",
+      "description": "ポケモン　一匹の　{{restorePoints, fullwidth}}ＨＰ、または　{{restorePercent, fullwidth}}%　のどちらか　高い方を　回復する",
       "extra": {
         "fully": "ポケモン　１匹の　ＨＰを　すべて　回復する",
         "fullyWithStatus": "ポケモン　１匹の　ＨＰと　状態異常を　すべて　回復する"
@@ -34,23 +34,23 @@
       }
     },
     "PokemonAllMovePpRestoreModifierType": {
-      "description": "ポケモンが　覚えている　４つの　技の　ＰＰを　{{restorePoints}}ずつ　回復する",
+      "description": "ポケモンが　覚えている　４つの　技の　ＰＰを　{{restorePoints, fullwidth}}ずつ　回復する",
       "extra": {
         "fully": "ポケモンが　覚えている　４つの　技の　ＰＰを　すべて　回復する"
       }
     },
     "PokemonPpUpModifierType": {
-      "description": "ポケモンが　覚えている　技のうち　１つの　ＰＰの　最大値を　５ごとに　{{upPoints}}ポイントずつ　上げる　（最大３）"
+      "description": "ポケモンが　覚えている　技のうち　１つの　ＰＰの　最大値を　５ごとに　{{upPoints, fullwidth}}ポイントずつ　上げる　（最大３）"
     },
     "PokemonNatureChangeModifierType": {
       "name": "{{natureName}}ミント",
       "description": "ポケモンの　性格を　{{natureName}}に　変える\n（あとで　この性格を　スターター　画面でも　選べる）"
     },
     "DoubleBattleChanceBoosterModifierType": {
-      "description": "バトル{{battleCount}}回の　間　ダブルバトルに　なる　確率を　４倍に　する"
+      "description": "バトル{{battleCount, fullwidth}}回の　間　ダブルバトルに　なる　確率を　４倍に　する"
     },
     "TempStatStageBoosterModifierType": {
-      "description": "全員の　手持ちポケモンの　{{stat}}を　最大５回の　バトルの間に　{{amount}}　上げる",
+      "description": "全員の　手持ちポケモンの　{{stat}}を　最大５回の　バトルの間に　{{amount, fullwidth}}　上げる",
       "extra": {
         "stage": "１段階",
         "percentage": "２０%"
@@ -60,17 +60,17 @@
       "description": "ポケモンの　{{moveType}}タイプの　技の　威力を　２０％　上げる"
     },
     "PokemonLevelIncrementModifierType": {
-      "description": "ポケモンの　レベルを　{{levels}}　上げる"
+      "description": "ポケモンの　レベルを　{{levels, fullwidth}}　上げる"
     },
     "AllPokemonLevelIncrementModifierType": {
-      "description": "手持ちポケモンの　全員のレベルを　{{levels}}　上げる"
+      "description": "手持ちポケモンの　全員のレベルを　{{levels, fullwidth}}　上げる"
     },
     "BaseStatBoosterModifierType": {
       "description": "{{stat}}の　基礎ポイントを　１０％　あげる。個体値が　高けば高いほど　飲める　限界が　上がる。"
     },
     "PokemonBaseStatFlatModifierType": {
       "name": "もりのヨウカン",
-      "description": "持たせると　基本能力が　{{statValue}}　上がる。　謎の　夢の　あとに　見つけた　お菓子。"
+      "description": "持たせると　基本能力が　{{statValue, fullwidth}}　上がる。　謎の　夢の　あとに　見つけた　お菓子。"
     },
     "AllPokemonFullHpRestoreModifierType": {
       "description": "手持ちポケモン　全員の　ＨＰを　すべて　回復する"
@@ -79,7 +79,7 @@
       "description": "ひんしに　なってしまった　ポケモン　全員の　ＨＰを　すべて　回復する"
     },
     "MoneyRewardModifierType": {
-      "description": "{{moneyMultiplier}}額の　円を　与える（{{moneyAmount}}円）",
+      "description": "{{moneyMultiplier}}額の　円を　与える（{{moneyAmount, fullwidth}}円）",
       "extra": {
         "small": "小",
         "moderate": "ある金",
@@ -87,26 +87,26 @@
       }
     },
     "ExpBoosterModifierType": {
-      "description": "もらえる　経験値を　{{boostPercent}}％　増やす"
+      "description": "もらえる　経験値を　{{boostPercent, fullwidth}}％　増やす"
     },
     "PokemonExpBoosterModifierType": {
-      "description": "持っているポケモンの　もらう経験値を　{{boostPercent}}％　増やす"
+      "description": "持っているポケモンの　もらう経験値を　{{boostPercent, fullwidth}}％　増やす"
     },
     "PokemonFriendshipBoosterModifierType": {
       "description": "持たせると　なかよし度の　収穫が　５０％で　上がる"
     },
     "PokemonMoveAccuracyBoosterModifierType": {
-      "description": "技の　命中率を　{{accuracyAmount}}で　増やす"
+      "description": "技の　命中率を　{{accuracyAmount, fullwidth}}で　増やす"
     },
     "PokemonMultiHitModifierType": {
       "description": "持たせると　攻撃技の　ダメージの　２５％が　もう一回の　攻撃で　出す"
     },
     "TmModifierType": {
-      "name": "わざマシン{{moveId}}　{{moveName}}",
+      "name": "わざマシン{{moveId, fullwidth}}　{{moveName}}",
       "description": "ポケモンに　{{moveName}}を　教える"
     },
     "TmModifierTypeWithInfo": {
-      "name": "わざマシン{{moveId}}　{{moveName}}",
+      "name": "わざマシン{{moveId, fullwidth}}　{{moveName}}",
       "description": "ポケモンに　{{moveName}}を　教える\n（Cキー/Shiftキーを　押すと　技情報が　見える）"
     },
     "EvolutionItemModifierType": {
@@ -123,16 +123,16 @@
       "description": "テラスタイプを　{{teraType}}に　する"
     },
     "ContactHeldItemTransferChanceModifierType": {
-      "description": "持っているポケモンが　攻撃すると　相手の　持っている　アイテムを　{{chancePercent}}％の　確率で　盗む"
+      "description": "持っているポケモンが　攻撃すると　相手の　持っている　アイテムを　{{chancePercent, fullwidth}}％の　確率で　盗む"
     },
     "TurnHeldItemTransferModifierType": {
       "description": "毎ターン　相手の　持っている　アイテムを　一つ　吸い込んで　盗む"
     },
     "EnemyAttackStatusEffectChanceModifierType": {
-      "description": "攻撃技に　{{chancePercent}}％の　確率で　{{statusEffect}}を　与える"
+      "description": "攻撃技に　{{chancePercent, fullwidth}}％の　確率で　{{statusEffect}}を　与える"
     },
     "EnemyEndureChanceModifierType": {
-      "description": "ひんしに　なりそうな　技を　受けても　{{chancePercent}}％の　確率で　ＨＰを　１だけ　残して　耐える"
+      "description": "ひんしに　なりそうな　技を　受けても　{{chancePercent, fullwidth}}％の　確率で　ＨＰを　１だけ　残して　耐える"
     },
     "RARE_CANDY": {
       "name": "ふしぎなアメ"

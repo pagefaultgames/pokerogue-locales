@@ -6,7 +6,7 @@
     "name": "未解鎖"
   },
   "moneyAchv": {
-    "description": "累計獲得 ₽{{moneyAmount}}"
+    "description": "累計獲得 ₽{{moneyAmount, fullwidth}}"
   },
   "10KMoney": {
     "name": "小有積蓄",
@@ -25,7 +25,7 @@
     "name_female": "暴發戶"
   },
   "damageAchv": {
-    "description": "在單次攻擊中造成\n {{damageAmount}} 點傷害"
+    "description": "在單次攻擊中造成\n {{damageAmount, fullwidth}} 點傷害"
   },
   "250Dmg": {
     "name": "重拳出擊"
@@ -43,7 +43,7 @@
     "name_female": "一拳超人"
   },
   "healAchv": {
-    "description": "通過技能、能力或攜帶的道具\n一次性治療 {{healAmount}} {{HP}}點"
+    "description": "通過技能、能力或攜帶的道具\n一次性治療 {{healAmount, fullwidth}} {{HP, fullwidth}}點"
   },
   "250Heal": {
     "name": "新手奶媽",
@@ -62,7 +62,7 @@
     "name_female": "泉水"
   },
   "levelAchv": {
-    "description": "將一隻寶可夢提升到 Lv{{level}}"
+    "description": "將一隻寶可夢提升到 Lv{{level, fullwidth}}"
   },
   "lv100": {
     "name": "别急，後面還有"
@@ -75,7 +75,7 @@
     "name": "天外有天"
   },
   "ribbonAchv": {
-    "description": "累計獲得 {{ribbonAmount}} 個勛章"
+    "description": "累計獲得 {{ribbonAmount, fullwidth}} 個勛章"
   },
   "10Ribbons": {
     "name": "寶可夢聯盟冠軍",

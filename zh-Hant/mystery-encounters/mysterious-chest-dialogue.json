@@ -6,7 +6,7 @@
   "option": {
     "1": {
       "label": "打開",
-      "tooltip": "@[SUMMARY_BLUE]{(35%) 某種東西}\n@[SUMMARY_GREEN]{({{trapPercent}}%) 一般獎勵}\n@[SUMMARY_GREEN]{({{commonPercent}}%) 精美獎勵}\n@[SUMMARY_GREEN]{({{roguePercent}}%) 珍稀獎勵}\n@[SUMMARY_GREEN]{({{masterPercent}}%) 超凡獎勵}",
+      "tooltip": "@[SUMMARY_BLUE]{({{trapPercent, fullwidth}}%) 某種東西}\n@[SUMMARY_GREEN]{({{commonPercent, fullwidth}}%) 一般獎勵}\n@[SUMMARY_GREEN]{({{ultraPercent, fullwidth}}%) 精美獎勵}\n@[SUMMARY_GREEN]{({{roguePercent, fullwidth}}%) 珍稀獎勵}\n@[SUMMARY_GREEN]{({{masterPercent, fullwidth}}%) 超凡獎勵}",
       "selected": "你打開箱子發現……",
       "normal": "只是一些普通的工具和物品。",
       "good": "一些不錯的工具和物品！",

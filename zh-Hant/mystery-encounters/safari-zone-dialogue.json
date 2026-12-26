@@ -1,12 +1,12 @@
 {
   "intro": "到狩獵地帶了！",
   "title": "狩獵地帶",
-  "description": "這裡有各種稀有和特殊的寶可夢！\n如果選擇進入，你將有@[TOOLTIP_TITLE]{ {{numEncounters}}次機會遇到野生寶可夢}，供你捕捉。\n但注意了，它們可能會在你捕捉到之前逃走！",
+  "description": "這裡有各種稀有和特殊的寶可夢！\n如果選擇進入，你將有@[TOOLTIP_TITLE]{ {{numEncounters, fullwidth}}次機會遇到野生寶可夢}，供你捕捉。\n但注意了，它們可能會在你捕捉到之前逃走！",
   "query": "要進去試試嗎？",
   "option": {
     "1": {
       "label": "進入",
-      "tooltip": "(-)支付{{option1Money, money}}\n@[SUMMARY_GREEN]{(?)狩獵地帶}",
+      "tooltip": "(-)支付{{option1Money, money, fullwidth}}\n@[SUMMARY_GREEN]{(?)狩獵地帶}",
       "selected": "該試試運氣了！"
     },
     "2": {
@@ -40,7 +40,7 @@
     "busyEating": "{{pokemonName}}忙着進食！",
     "angry": "{{pokemonName}}發怒了！",
     "besideItselfAngry": "{{pokemonName}}憤怒至極！",
-    "remainingCount": "還有{{remainingCount}}只寶可夢！"
+    "remainingCount": "還有{{remainingCount, fullwidth}}只寶可夢！"
   },
   "outro": "真是有趣的經歷！"
 }

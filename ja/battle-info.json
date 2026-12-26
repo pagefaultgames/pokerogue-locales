@@ -1,8 +1,8 @@
 {
   "generation": "{{generation}}",
-  "hpPercent": "{{percent}}％",
-  "hpPercentWithShields_one": "{{percent}}％ (シールド：{{count}}つ)",
-  "hpPercentWithShields_few": "{{percent}}％ (シールド：{{count}}つ)",
-  "hpPercentWithShields_many": "{{percent}}％ (シールド：{{count}}つ)",
-  "hpPercentWithShields_other": "{{percent}}％ (シールド：{{count}}つ)"
+  "hpPercent": "{{percent, fullwidth}}％",
+  "hpPercentWithShields_one": "{{percent, fullwidth}}％ (シールド：{{count, fullwidth}}つ)",
+  "hpPercentWithShields_few": "{{percent, fullwidth}}％ (シールド：{{count, fullwidth}}つ)",
+  "hpPercentWithShields_many": "{{percent, fullwidth}}％ (シールド：{{count, fullwidth}}つ)",
+  "hpPercentWithShields_other": "{{percent, fullwidth}}％ (シールド：{{count, fullwidth}}つ)"
 }

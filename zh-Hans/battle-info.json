@@ -1,8 +1,8 @@
 {
   "generation": "第{{generation}}世代",
-  "hpPercent": "{{percent}}％",
-  "hpPercentWithShields_one": "{{percent}}％（{{count}}护盾）",
-  "hpPercentWithShields_few": "{{percent}}％（{{count}}护盾）",
-  "hpPercentWithShields_many": "{{percent}}％（{{count}}护盾）",
-  "hpPercentWithShields_other": "{{percent}}％（{{count}}护盾）"
+  "hpPercent": "{{percent, fullwidth}}％",
+  "hpPercentWithShields_one": "{{percent, fullwidth}}％（{{count, fullwidth}}护盾）",
+  "hpPercentWithShields_few": "{{percent, fullwidth}}％（{{count, fullwidth}}护盾）",
+  "hpPercentWithShields_many": "{{percent, fullwidth}}％（{{count, fullwidth}}护盾）",
+  "hpPercentWithShields_other": "{{percent, fullwidth}}％（{{count, fullwidth}}护盾）"
 }

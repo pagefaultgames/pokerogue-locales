@@ -3,17 +3,17 @@
   "speaker": "お坊っちゃま",
   "introDialogue": "こんにちは！$まるで　素敵滅法な　{{strongestPokemon}}を\n飼っている　ことに　気づかずには　いられません！$ずーっと　そのような　\nポケモンを　飼いたかったんです！$ねッ　気前よく　支払って　サービスで\nこの古くて　安かった石を　あげて　いかがですか？",
   "title": "断れない申し出",
-  "description": "お坊っちゃまは {{strongestPokemon}}の 代わりに @[TOOLTIP_TITLE]{ {{itemName}}}と {{price, money}}を 申し出ています。 交換として 結構 すごいですが、 本当に こんな 強い 仲間と 別れるのを 耐えられますか？",
+  "description": "お坊っちゃまは {{strongestPokemon}}の 代わりに @[TOOLTIP_TITLE]{ {{itemName}}}と {{price, money, fullwidth}}を 申し出ています。 交換として 結構 すごいですが、 本当に こんな 強い 仲間と 別れるのを 耐えられますか？",
   "query": "どうしますか？",
   "option": {
     "1": {
       "label": "申し出を受け取る",
-      "tooltip": "(-) {{strongestPokemon}}を失う\n(+) @[TOOLTIP_TITLE]{ {{itemName}}}をもらう\n(+) {{price, money}}をもらう",
+      "tooltip": "(-) {{strongestPokemon}}を失う\n(+) @[TOOLTIP_TITLE]{ {{itemName}}}をもらう\n(+) {{price, money, fullwidth}}をもらう",
       "selected": "素晴らしい！\n@d{32} {{strongestPokemon}}　こっち　こっち！$ヨットクラブの　みんなに\nおまえを　自慢するぞ！$きっと　ヤキモチを　焼くね……\nふへへへ"
     },
     "2": {
       "label": "ガキを恐喝",
-      "tooltip": "(+) {{option2PrimaryName}}は{{moveOrAbility}}を使う\n(+) {{price, money}}を貰う",
+      "tooltip": "(+) {{option2PrimaryName}}は{{moveOrAbility}}を使う\n(+) {{price, money, fullwidth}}を貰う",
       "tooltipDisabled": "選ぶには 手持ちポケモンが 特定な 技や 特性が 必要",
       "selected": "いやあ！　{{liepardName}}　泥棒だ！$お父さんの　弁護士は\nキサマを　連絡するぞ！！"
     },

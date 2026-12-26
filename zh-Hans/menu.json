@@ -65,7 +65,7 @@
   "errorServerDown": "糟糕！访问服务器时发生了错误。\n\n你可以保持页面开启，\n游戏会自动重新连接。\n也请确认我们发布在Discord频道里#announcements上的公告。",
   "noSaves": "你没有任何记录文件！",
   "tooManySaves": "你的记录文件太多了！",
-  "eventTimer": "活动截止：{{days}}天 {{hours}}时 {{mins}}分 {{secs}}秒",
+  "eventTimer": "活动截止：{{days, fullwidth}}天 {{hours, fullwidth}}时 {{mins, fullwidth}}分 {{secs, fullwidth}}秒",
   "serverErrorGenerateSalt": "无法安全验证密码",
   "serverErrorGenerateToken": "无法生成验证token",
   "serverErrorAddSession": "无法创建会话",

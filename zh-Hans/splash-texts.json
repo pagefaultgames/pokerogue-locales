@@ -1,5 +1,5 @@
 {
-  "battlesWon": "{{count, number}} 场胜利！",
+  "battlesWon": "{{count, number, fullwidth}} 场胜利！",
   "underratedPokemon": "冷门宝可梦：{{pokemonName}}！",
   "joinTheDiscord": "加入Discord！",
   "infiniteLevels": "等级无限！",
@@ -170,7 +170,7 @@
   "oneBattleAfterAnother": "一场接一场的战斗！",
   "onlyUnfairWhenILose": "只有我输了的时候才是不公平的！",
   "twoPlusTwoNotFish": "2+2不等于鲤鱼王",
-  "itsBeenTotalRuns": "这是第{{cycleCountNoOrdinal}}场…",
+  "itsBeenTotalRuns": "这是第{{cycleCountNoOrdinal, fullwidth}}场…",
   "letsGetHumid": "滋润一下吧！",
   "genericEvent": {
     "wEvent": "活动开了没"

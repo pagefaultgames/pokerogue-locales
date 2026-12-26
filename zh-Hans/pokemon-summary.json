@@ -5,7 +5,7 @@
   "type": "属性",
   "unknownTrainer": "未知",
   "ot": "训练师",
-  "idNo": "ID No.{{idNo}}",
+  "idNo": "ID No.{{idNo, fullwidth}}",
   "nature": "性格",
   "expPoints": "现在的经验值",
   "lv": "",
@@ -15,8 +15,8 @@
   "deleteMove": "遗忘招式",
   "memoString": "{{natureFragment}} 性格，\n{{metFragment}}",
   "metFragment": {
-    "normal": "在等级{{level}}时，\n于{{biome}}第{{wave}}波与你相遇",
-    "apparently": "命中注定般地相遇于{{level}}，\n{{biome}}。"
+    "normal": "在等级{{level, fullwidth}}时，\n于{{biome}}第{{wave, fullwidth}}波与你相遇",
+    "apparently": "命中注定般地相遇于{{level, fullwidth}}，\n{{biome}}。"
   },
   "natureFragment": {
     "hardy": "{{nature}}",

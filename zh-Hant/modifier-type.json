@@ -1,12 +1,12 @@
 {
   "ModifierType": {
     "AddPokeballModifierType": {
-      "name": "{{modifierCount}}× {{pokeballName}}",
-      "description": "獲得 {{pokeballName}} ×{{modifierCount}}（已有：{{pokeballAmount}}）\n捕捉倍率：{{catchRate}}。"
+      "name": "{{modifierCount, fullwidth}}× {{pokeballName}}",
+      "description": "獲得 {{pokeballName}} ×{{modifierCount, fullwidth}}（已有：{{pokeballAmount, fullwidth}}）\n捕捉倍率：{{catchRate, fullwidth}}。"
     },
     "AddVoucherModifierType": {
-      "name": "{{modifierCount}}x {{voucherTypeName}}",
-      "description": "獲得 {{voucherTypeName}} x{{modifierCount}}。"
+      "name": "{{modifierCount, fullwidth}}x {{voucherTypeName}}",
+      "description": "獲得 {{voucherTypeName}} x{{modifierCount, fullwidth}}。"
     },
     "PokemonHeldItemModifierType": {
       "extra": {
@@ -15,42 +15,42 @@
       }
     },
     "PokemonHpRestoreModifierType": {
-      "description": "爲一隻寶可夢恢復 {{restorePoints}} ＨＰ 或 {{restorePercent}}% ＨＰ，取最大值。",
+      "description": "爲一隻寶可夢恢復 {{restorePoints, fullwidth}} ＨＰ 或 {{restorePercent, fullwidth}}% ＨＰ，取最大值。",
       "extra": {
         "fully": "爲一隻寶可夢恢復全部ＨＰ。",
         "fullyWithStatus": "爲一隻寶可夢恢復全部ＨＰ並消除所有負面\n狀態。"
       }
     },
     "PokemonReviveModifierType": {
-      "description": "復活一隻寶可夢並恢復 {{restorePercent}}% ＨＰ。"
+      "description": "復活一隻寶可夢並恢復 {{restorePercent, fullwidth}}% ＨＰ。"
     },
     "PokemonStatusHealModifierType": {
       "description": "爲一隻寶可夢消除所有負面狀態。"
     },
     "PokemonPpRestoreModifierType": {
-      "description": "爲一隻寶可夢的一個招式恢復 {{restorePoints}} ＰＰ。",
+      "description": "爲一隻寶可夢的一個招式恢復 {{restorePoints, fullwidth}} ＰＰ。",
       "extra": {
         "fully": "完全恢復一隻寶可夢一個招式的ＰＰ。"
       }
     },
     "PokemonAllMovePpRestoreModifierType": {
-      "description": "爲一隻寶可夢的所有招式恢復 {{restorePoints}} ＰＰ。",
+      "description": "爲一隻寶可夢的所有招式恢復 {{restorePoints, fullwidth}} ＰＰ。",
       "extra": {
         "fully": "爲一隻寶可夢的所有招式恢復所有ＰＰ。"
       }
     },
     "PokemonPpUpModifierType": {
-      "description": "永久提升一個招式的ＰＰ，每５點最大ＰＰ增加{{upPoints}}（最多３點）。"
+      "description": "永久提升一個招式的ＰＰ，每５點最大ＰＰ增加{{upPoints, fullwidth}}（最多３點）。"
     },
     "PokemonNatureChangeModifierType": {
       "name": "{{natureName}}薄荷",
       "description": "將一隻寶可夢的性格改爲{{natureName}}併爲該寶可\n夢永久解鎖該性格。"
     },
     "DoubleBattleChanceBoosterModifierType": {
-      "description": "遭遇雙打機率提升四倍，持續{{battleCount}}場戰鬥。"
+      "description": "遭遇雙打機率提升四倍，持續{{battleCount, fullwidth}}場戰鬥。"
     },
     "TempStatStageBoosterModifierType": {
-      "description": "提升全隊的{{stat}}{{amount}}級，持續５場戰鬥。",
+      "description": "提升全隊的{{stat}}{{amount, fullwidth}}級，持續５場戰鬥。",
       "extra": {
         "stage": "１階",
         "percentage": "２０%"
@@ -60,17 +60,17 @@
       "description": "一隻寶可夢的{{moveType}}系招式威力提升２０%。"
     },
     "PokemonLevelIncrementModifierType": {
-      "description": "使一只寶可夢的等級提升{{levels}}級。"
+      "description": "使一只寶可夢的等級提升{{levels, fullwidth}}級。"
     },
     "AllPokemonLevelIncrementModifierType": {
-      "description": "使一只寶可夢的等級提升{{levels}}級。"
+      "description": "使一只寶可夢的等級提升{{levels, fullwidth}}級。"
     },
     "BaseStatBoosterModifierType": {
       "description": "增加持有者的{{stat}}１０%，個體值越高堆疊\n上限越高。"
     },
     "PokemonBaseStatFlatModifierType": {
       "name": "森之羊羹",
-      "description": "增加持有者{{stats}}的基礎屬性{{statValue}}，來自於一場怪夢。"
+      "description": "增加持有者{{stats}}的基礎屬性{{statValue, fullwidth}}，來自於一場怪夢。"
     },
     "AllPokemonFullHpRestoreModifierType": {
       "description": "所有寶可夢完全恢復ＨＰ。"
@@ -79,7 +79,7 @@
       "description": "復活所有瀕死寶可夢，完全恢復ＨＰ。"
     },
     "MoneyRewardModifierType": {
-      "description": "獲得{{moneyMultiplier}}金錢（₽{{moneyAmount}}）。",
+      "description": "獲得{{moneyMultiplier}}金錢（₽{{moneyAmount, fullwidth}}）。",
       "extra": {
         "small": "少量",
         "moderate": "中等",
@@ -87,26 +87,26 @@
       }
     },
     "ExpBoosterModifierType": {
-      "description": "經驗值獲取量增加{{boostPercent}}%。"
+      "description": "經驗值獲取量增加{{boostPercent, fullwidth}}%。"
     },
     "PokemonExpBoosterModifierType": {
-      "description": "持有者經驗值獲取量增加{{boostPercent}}%。"
+      "description": "持有者經驗值獲取量增加{{boostPercent, fullwidth}}%。"
     },
     "PokemonFriendshipBoosterModifierType": {
       "description": "親密度獲取量增加５０%。"
     },
     "PokemonMoveAccuracyBoosterModifierType": {
-      "description": "招式命中率增加{{accuracyAmount}}。"
+      "description": "招式命中率增加{{accuracyAmount, fullwidth}}。"
     },
     "PokemonMultiHitModifierType": {
       "description": "將持有者本次傷害的２５%轉化為一次獨立的攻擊。"
     },
     "TmModifierType": {
-      "name": "招式學習器 {{moveId}} - {{moveName}}",
+      "name": "招式學習器 {{moveId, fullwidth}} - {{moveName}}",
       "description": "教會一隻寶可夢{{moveName}}。"
     },
     "TmModifierTypeWithInfo": {
-      "name": "招式學習器{{moveId}} - {{moveName}}",
+      "name": "招式學習器{{moveId, fullwidth}} - {{moveName}}",
       "description": "教會一隻寶可夢{{moveName}}\n(按住C或者Shift查看更多信息)"
     },
     "EvolutionItemModifierType": {
@@ -123,16 +123,16 @@
       "description": "將寶可夢的太晶屬性變爲{{teraType}}。"
     },
     "ContactHeldItemTransferChanceModifierType": {
-      "description": "攻擊時{{chancePercent}}%概率偷取對手物品。"
+      "description": "攻擊時{{chancePercent, fullwidth}}%概率偷取對手物品。"
     },
     "TurnHeldItemTransferModifierType": {
       "description": "持有者每回合從對手那裏獲得一個持有的物品。"
     },
     "EnemyAttackStatusEffectChanceModifierType": {
-      "description": "攻擊時{{chancePercent}}%概率造成{{statusEffect}}。"
+      "description": "攻擊時{{chancePercent, fullwidth}}%概率造成{{statusEffect}}。"
     },
     "EnemyEndureChanceModifierType": {
-      "description": "增加{{chancePercent}}%遭受攻擊的概率。"
+      "description": "增加{{chancePercent, fullwidth}}%遭受攻擊的概率。"
     },
     "RARE_CANDY": {
       "name": "神奇糖果"

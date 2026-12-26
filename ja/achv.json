@@ -6,7 +6,7 @@
     "name": "なし"
   },
   "moneyAchv": {
-    "description": "一回の ランで {{moneyAmount}}円を 稼ぐ"
+    "description": "一回の ランで {{moneyAmount, fullwidth}}円を 稼ぐ"
   },
   "10KMoney": {
     "name": "お金を持つ人",
@@ -25,7 +25,7 @@
     "name_female": "超富裕層"
   },
   "damageAchv": {
-    "description": "一撃で ＨＰ{{damageAmount}}の ダメージを 与える"
+    "description": "一撃で ＨＰ{{damageAmount, fullwidth}}の ダメージを 与える"
   },
   "250Dmg": {
     "name": "力持ち"
@@ -43,7 +43,7 @@
     "name_female": "ワンパンウーマン"
   },
   "healAchv": {
-    "description": "１つの 技や 特性や 持たせたアイテムで {{ＨＰ}}{{healAmount}}を 一気に 回復する"
+    "description": "１つの 技や 特性や 持たせたアイテムで {{HP, fullwidth}}{{healAmount, fullwidth}}を 一気に 回復する"
   },
   "250Heal": {
     "name": "回復発見者",
@@ -62,7 +62,7 @@
     "name_female": "ジョーイさん"
   },
   "levelAchv": {
-    "description": "１匹の ポケモンを Lv.{{level}}まで 上げる"
+    "description": "１匹の ポケモンを Lv.{{level, fullwidth}}まで 上げる"
   },
   "lv100": {
     "name": "まだまだだよ"
@@ -75,7 +75,7 @@
     "name": "向こうの向こうを超え"
   },
   "ribbonAchv": {
-    "description": "{{ribbonAmount}}巻の リボンを 得る"
+    "description": "{{ribbonAmount, fullwidth}}巻の リボンを 得る"
   },
   "10Ribbons": {
     "name": "ポケモンリーグチャンピオン",

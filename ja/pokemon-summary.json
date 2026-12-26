@@ -5,7 +5,7 @@
   "type": "タイプ",
   "unknownTrainer": "？？？",
   "ot": "親",
-  "idNo": "ID No.{{idNo}}",
+  "idNo": "ID No.{{idNo, fullwidth}}",
   "nature": "性格",
   "expPoints": "現在の経験値",
   "lv": "",
@@ -15,8 +15,8 @@
   "deleteMove": "技を忘れる",
   "memoString": "{{natureFragment}}な性格。\n{{metFragment}}",
   "metFragment": {
-    "normal": "ラウンド{{wave}}に{{biome}}で\n{{level}}の時に出会った。",
-    "apparently": "{{biome}}で\n{{level}}の時に出会ったようだ。"
+    "normal": "ラウンド{{wave, fullwidth}}に{{biome}}で\n{{level, fullwidth}}の時に出会った。",
+    "apparently": "{{biome}}で\n{{level, fullwidth}}の時に出会ったようだ。"
   },
   "natureFragment": {
     "hardy": "{{nature}}",
