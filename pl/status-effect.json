@@ -6,7 +6,8 @@
     "name": "Zatrucie",
     "description": "zatrucie",
     "obtain": "Pokémon {{pokemonNameWithAffix}} \nzostał otruty!",
-    "obtainSource": "Pokémon {{pokemonNameWithAffix}}\nzostał otruty przez {{sourceText}}!"
+    "obtainSource": "Pokémon {{pokemonNameWithAffix}}\nzostał otruty przez {{sourceText}}!",
+    "overlap": "{{pokemonNameWithAffix}} jest już zatruty!"
   },
   "toxic": {
     "description": "zatrucie"
@@ -24,11 +25,19 @@
     "description": "sen",
     "obtain": "Pokémon {{pokemonNameWithAffix}}\nzasnął!",
     "obtainSource": "Pokémon {{pokemonNameWithAffix}}\nzostał uśpiony przez {{sourceText}}!",
+    "activation": "{{pokemonNameWithAffix}} smacznie śpi.",
+    "overlap": "{{pokemonNameWithAffix}} już śpi!",
     "heal": "Pokémon {{pokemonNameWithAffix}} się zbudził!"
   },
   "freeze": {
     "name": "Zamrożenie",
-    "description": "zamrożenie"
+    "description": "zamrożenie",
+    "obtain": "{{pokemonNameWithAffix}} zamarzł na kość!",
+    "obtainSource": "{{pokemonNameWithAffix}} został zamrożony\nprzez {{sourceText, pl_accusative}}!",
+    "activation": "{{pokemonNameWithAffix}} \njest zamarznięty na kość!",
+    "overlap": "{{pokemonNameWithAffix}} \njuż jest zamrożony!",
+    "heal": "{{pokemonNameWithAffix}} się rozmroził!",
+    "healByMove": "{{moveName}} {{pokemonNameWithAffix, pl_genitive}}\nstopił lód!"
   },
   "burn": {
     "name": "Oparzenie",
