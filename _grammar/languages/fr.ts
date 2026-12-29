@@ -187,6 +187,31 @@ export function applyFrenchElision(text: string, protectedValues: readonly strin
   });
 }
 
+// Restrict contraction to interpolated wild/foe affixes; "de le" can also introduce a pronoun.
+function contractFrenchPokemonAffixes(text: string, variables: readonly string[]): string {
+  const affixStarts = new Set(
+    findProtectedSpans(text, variables.filter(value => /^le .+ (?:sauvage|ennemi)$/u.test(value))).map(
+      ([start]) => start,
+    ),
+  );
+  const protectedSpans = findProtectedSpans(text, variables);
+  return text.replace(
+    /(?<![\p{L}\p{N}'’])(de|à)(\s+)le(?=\s)/giu,
+    (match, preposition: string, whitespace: string, offset: number) => {
+      if (isProtected(protectedSpans, offset) || !affixStarts.has(offset + preposition.length + whitespace.length)) {
+        return match;
+      }
+      if (preposition === "DE") {
+        return "DU";
+      }
+      const contraction = preposition.toLocaleLowerCase("fr") === "à" ? "au" : "du";
+      return preposition[0] === preposition[0].toLocaleUpperCase("fr")
+        ? contraction[0].toLocaleUpperCase("fr") + contraction.slice(1)
+        : contraction;
+    },
+  );
+}
+
 export class FrenchElisionProcessor implements PostProcessorModule {
   public readonly name = "french-elision";
   public readonly type = "postProcessor";
@@ -197,9 +222,11 @@ export class FrenchElisionProcessor implements PostProcessorModule {
     options: ProcessorOptions | undefined,
     translator: { language?: string },
   ): string {
-    return getSourceLanguage(options, translator).startsWith("fr")
-      ? applyFrenchElision(value, getStringVariables(options))
-      : value;
+    if (!getSourceLanguage(options, translator).startsWith("fr")) {
+      return value;
+    }
+    const variables = getStringVariables(options);
+    return contractFrenchPokemonAffixes(applyFrenchElision(value, variables), variables);
   }
 }
 
