@@ -1,14 +1,14 @@
 {
   "intro": "あれは……@d{32} 宝箱？",
   "title": "謎の宝箱",
-  "description": "美しく 飾られた 宝箱が 地面に あります。 中には 何か 良いものが あるはず…… でしょう？",
+  "description": "美しく　飾られた　宝箱が　地面に　あります。\n中には　何か　良いものが　あるはず……　でしょう？",
   "query": "開けますか？",
   "option": {
     "1": {
       "label": "開ける",
       "tooltip": "@[SUMMARY_BLUE]{({{trapPercent, fullwidth}}％) 何かヒドい事}\n@[SUMMARY_GREEN]{({{commonPercent, fullwidth}}％) まあいいご褒美}\n@[SUMMARY_GREEN]{({{ultraPercent, fullwidth}}％) 良いご褒美}\n@[SUMMARY_GREEN]{({{roguePercent, fullwidth}}％) すごいご褒美}\n@[SUMMARY_GREEN]{({{masterPercent, fullwidth}}％) 素晴らしいご褒美}",
       "selected": "宝箱を　開けると　見つけるのは……",
-      "normal": "普通の　道具や　アイテム　だけです…… ",
+      "normal": "普通の　道具や　アイテム　だけです……",
       "good": "結構　良い道具や　アイテム　です。",
       "great": "すごい　道具や　アイテム　ですね！",
       "amazing": "わあ！　何と　素晴らしい　アイテム！",
