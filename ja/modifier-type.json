@@ -15,14 +15,14 @@
       }
     },
     "PokemonHpRestoreModifierType": {
-      "description": "ポケモン　一匹の　{{restorePoints, fullwidth}}ＨＰ、または　{{restorePercent, fullwidth}}%　のどちらか　高い方を　回復する",
+      "description": "ポケモン　一匹の　{{restorePoints, fullwidth}}ＨＰ、または　{{restorePercent, fullwidth}}％　のどちらか　高い方を　回復する",
       "extra": {
         "fully": "ポケモン　１匹の　ＨＰを　すべて　回復する",
         "fullyWithStatus": "ポケモン　１匹の　ＨＰと　状態異常を　すべて　回復する"
       }
     },
     "PokemonReviveModifierType": {
-      "description": "ひんしに　なった　ポケモン　１匹を　元気にした上で　ＨＰを　{{restorePercent, fullwidth}}%　回復する"
+      "description": "ひんしに　なった　ポケモン　１匹を　元気にした上で　ＨＰを　{{restorePercent, fullwidth}}％　回復する"
     },
     "PokemonStatusHealModifierType": {
       "description": "ポケモン　１匹の　状態の　異常を　すべて　回復する"
@@ -53,7 +53,7 @@
       "description": "全員の　手持ちポケモンの　{{stat}}を　最大５回の　バトルの間に　{{amount, fullwidth}}　上げる",
       "extra": {
         "stage": "１段階",
-        "percentage": "２０%"
+        "percentage": "２０％"
       }
     },
     "AttackTypeBoosterModifierType": {
