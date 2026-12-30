@@ -22,7 +22,7 @@
       }
     },
     "PokemonReviveModifierType": {
-      "description": "复活一只宝可梦并回复 {{restorePercent, fullwidth}}% ＨＰ。"
+      "description": "复活一只宝可梦并回复 {{restorePercent, fullwidth}}％ ＨＰ。"
     },
     "PokemonStatusHealModifierType": {
       "description": "为一只宝可梦消除所有负面状态。"
@@ -53,11 +53,11 @@
       "description": "提升全队的{{stat}}{{amount, fullwidth}}，持续５场战斗。",
       "extra": {
         "stage": "１阶",
-        "percentage": "２０%"
+        "percentage": "２０％"
       }
     },
     "AttackTypeBoosterModifierType": {
-      "description": "一只宝可梦的{{moveType}}系招式威力提升２０%。"
+      "description": "一只宝可梦的{{moveType}}系招式威力提升２０％。"
     },
     "PokemonLevelIncrementModifierType": {
       "description": "使一只宝可梦的等级提升{{levels, fullwidth}}级。"
@@ -66,7 +66,7 @@
       "description": "使所有宝可梦的等级提升{{levels, fullwidth}}级。"
     },
     "BaseStatBoosterModifierType": {
-      "description": "增加１０%持有者的{{stat}}，\n个体值越高堆叠上限越高。"
+      "description": "增加１０％持有者的{{stat}}，\n个体值越高堆叠上限越高。"
     },
     "PokemonBaseStatFlatModifierType": {
       "name": "森之羊羹",
@@ -87,19 +87,19 @@
       }
     },
     "ExpBoosterModifierType": {
-      "description": "经验值获取量增加{{boostPercent, fullwidth}}%。"
+      "description": "经验值获取量增加{{boostPercent, fullwidth}}％。"
     },
     "PokemonExpBoosterModifierType": {
-      "description": "持有者经验值获取量增加{{boostPercent, fullwidth}}%。"
+      "description": "持有者经验值获取量增加{{boostPercent, fullwidth}}％。"
     },
     "PokemonFriendshipBoosterModifierType": {
-      "description": "亲密度获取量增加５０%。"
+      "description": "亲密度获取量增加５０％。"
     },
     "PokemonMoveAccuracyBoosterModifierType": {
       "description": "招式命中率增加{{accuracyAmount}}。"
     },
     "PokemonMultiHitModifierType": {
-      "description": "将持有者本次伤害的２５%转化为一次独立的攻击。"
+      "description": "将持有者本次伤害的２５％转化为一次独立的攻击。"
     },
     "TmModifierType": {
       "name": "招式学习器{{moveId, fullwidth}} - {{moveName}}",
@@ -123,16 +123,16 @@
       "description": "将宝可梦的太晶属性变为{{teraType}}。"
     },
     "ContactHeldItemTransferChanceModifierType": {
-      "description": "攻击时{{chancePercent, fullwidth}}%概率\n偷取对手物品。"
+      "description": "攻击时{{chancePercent, fullwidth}}％概率\n偷取对手物品。"
     },
     "TurnHeldItemTransferModifierType": {
       "description": "持有者每回合从对手那里\n获得一个持有的物品。"
     },
     "EnemyAttackStatusEffectChanceModifierType": {
-      "description": "攻击时{{chancePercent, fullwidth}}%概率造成{{statusEffect}}。"
+      "description": "攻击时{{chancePercent, fullwidth}}％概率造成{{statusEffect}}。"
     },
     "EnemyEndureChanceModifierType": {
-      "description": "敌方增加{{chancePercent, fullwidth}}%的概率\n在本回合不会倒下。"
+      "description": "敌方增加{{chancePercent, fullwidth}}％的概率\n在本回合不会倒下。"
     },
     "RARE_CANDY": {
       "name": "神奇糖果"
@@ -224,7 +224,7 @@
     },
     "EXP_SHARE": {
       "name": "学习装置",
-      "description": "未参加对战的宝可梦获得２０%的经验值。"
+      "description": "未参加对战的宝可梦获得２０％的经验值。"
     },
     "EXP_BALANCE": {
       "name": "均衡型学习装置",
@@ -232,7 +232,7 @@
     },
     "OVAL_CHARM": {
       "name": "圆形护符",
-      "description": "当多只宝可梦参与战斗，分别获得总经验值\n１０%的额外经验值。"
+      "description": "当多只宝可梦参与战斗，分别获得总经验值\n１０％的额外经验值。"
     },
     "EXP_CHARM": {
       "name": "经验护符"
@@ -272,7 +272,7 @@
     },
     "SOUL_DEW": {
       "name": "心之水滴",
-      "description": "增加１０%宝可梦性格对数值的影响（加算）。"
+      "description": "增加１０％宝可梦性格对数值的影响（加算）。"
     },
     "NUGGET": {
       "name": "金珠"
@@ -285,15 +285,15 @@
     },
     "AMULET_COIN": {
       "name": "护符金币",
-      "description": "获得的金钱增加２０%。"
+      "description": "获得的金钱增加２０％。"
     },
     "GOLDEN_PUNCH": {
       "name": "黄金拳头",
-      "description": "将５０%造成的伤害转换为金钱。"
+      "description": "将５０％造成的伤害转换为金钱。"
     },
     "COIN_CASE": {
       "name": "代币盒",
-      "description": "每１０场战斗, 获得自己金钱１０%的利息。"
+      "description": "每１０场战斗, 获得自己金钱１０％的利息。"
     },
     "LOCK_CAPSULE": {
       "name": "上锁的容器",
@@ -310,7 +310,7 @@
     },
     "HEALING_CHARM": {
       "name": "治愈护符",
-      "description": "ＨＰ回复量增加１０%（不含复活）。"
+      "description": "ＨＰ回复量增加１０％（不含复活）。"
     },
     "CANDY_JAR": {
       "name": "糖果罐",
@@ -318,19 +318,19 @@
     },
     "BERRY_POUCH": {
       "name": "树果袋",
-      "description": "使用树果时增加３０%的几率不会消耗树果。"
+      "description": "使用树果时增加３０％的几率不会消耗树果。"
     },
     "FOCUS_BAND": {
       "name": "气势头带",
-      "description": "携带该道具的宝可梦增加１０%几率在受到攻击\n而将陷入濒死状态时，保留１点ＨＰ不陷入濒死状态。"
+      "description": "携带该道具的宝可梦增加１０％几率在受到攻击\n而将陷入濒死状态时，保留１点ＨＰ不陷入濒死状态。"
     },
     "QUICK_CLAW": {
       "name": "先制之爪",
-      "description": "增加１０%的几率无视速度优先使出招式\n（先制技能优先）。"
+      "description": "增加１０％的几率无视速度优先使出招式\n（先制技能优先）。"
     },
     "KINGS_ROCK": {
       "name": "王者之证",
-      "description": "使用任意原本不会造成畏缩状态的攻击，\n增加１０%几率使目标陷入畏缩状态。"
+      "description": "使用任意原本不会造成畏缩状态的攻击，\n增加１０％几率使目标陷入畏缩状态。"
     },
     "LEFTOVERS": {
       "name": "吃剩的东西",
@@ -396,15 +396,15 @@
     },
     "ENEMY_DAMAGE_BOOSTER": {
       "name": "伤害硬币",
-      "description": "造成５%额外伤害（乘算）。"
+      "description": "造成５％额外伤害（乘算）。"
     },
     "ENEMY_DAMAGE_REDUCTION": {
       "name": "防御硬币",
-      "description": "受到２.５%更少伤害（乘算）。"
+      "description": "受到２.５％更少伤害（乘算）。"
     },
     "ENEMY_HEAL": {
       "name": "回复硬币",
-      "description": "每回合回复２%最大ＨＰ。"
+      "description": "每回合回复２％最大ＨＰ。"
     },
     "ENEMY_ATTACK_POISON_CHANCE": {
       "name": "剧毒硬币"
@@ -417,14 +417,14 @@
     },
     "ENEMY_STATUS_EFFECT_HEAL_CHANCE": {
       "name": "万灵药硬币",
-      "description": "增加２.５%每回合治愈异常状态的概率。"
+      "description": "增加２.５％每回合治愈异常状态的概率。"
     },
     "ENEMY_ENDURE_CHANCE": {
       "name": "忍受硬币"
     },
     "ENEMY_FUSED_CHANCE": {
       "name": "融合硬币",
-      "description": "增加１%野生融合宝可梦出现概率。"
+      "description": "增加１％野生融合宝可梦出现概率。"
     },
     "MYSTERY_ENCOUNTER_SHUCKLE_JUICE_GOOD": {
       "name": "甜壶壶果汁",
