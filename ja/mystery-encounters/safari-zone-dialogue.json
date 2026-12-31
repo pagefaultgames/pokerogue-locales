@@ -6,41 +6,41 @@
   "option": {
     "1": {
       "label": "入場する",
-      "tooltip": "(-) {{option1Money, money, fullwidth}}を払う\n@[SUMMARY_GREEN]{(？) サファリゾーン}",
+      "tooltip": "（－）{{option1Money, money, fullwidth}}を払う\n@[SUMMARY_GREEN]{(？) サファリゾーン}",
       "selected": "運試し　しましょう！"
     },
     "2": {
       "label": "立ち去る",
-      "tooltip": "(-) ご褒美なし",
+      "tooltip": "（－）ご褒美なし",
       "selected": "わずかな　後悔の　気持ちで\nさっさと　先を　進みます。"
     }
   },
   "safari": {
     "1": {
       "label": "ボールを投げる",
-      "tooltip": "(+) モンスターボールを 投げる",
+      "tooltip": "（＋）モンスターボールを　投げる",
       "selected": "モンスターボールを　投げた！"
     },
     "2": {
       "label": "エサを投げる",
-      "tooltip": "(+) 捕捉率が上がる\n(-) 逃走率が 上がる かも",
+      "tooltip": "（＋）捕捉率が上がる\n（－）逃走率が　上がる　かも",
       "selected": "エサを　投げた！"
     },
     "3": {
       "label": "どろを投げる",
-      "tooltip": "(+) 逃走率が下がる\n(-) 捕捉率が 下がる かも",
+      "tooltip": "（＋）逃走率が下がる\n（－）捕捉率が　下がる　かも",
       "selected": "どろを　投げた！"
     },
     "4": {
       "label": "逃げる",
-      "tooltip": "(？) ポケモンから逃げる"
+      "tooltip": "（？）ポケモンから逃げる"
     },
     "watching": "{{pokemonName}}は　様子を　うかがっている！",
     "eating": "{{pokemonName}}は　エサを　たべている！",
     "busyEating": "{{pokemonName}}は　エサを　食べるのに　夢中だ！",
     "angry": "{{pokemonName}}は　怒っている！",
     "besideItselfAngry": "{{pokemonName}}は　怒りで　我を　忘れている！",
-    "remainingCount": "残る　ポケモン：　{{remainingCount, fullwidth}}匹！"
+    "remainingCount": "残る　ポケモン：{{remainingCount, fullwidth}}匹！"
   },
   "outro": "楽しい　小旅行でした！"
 }
