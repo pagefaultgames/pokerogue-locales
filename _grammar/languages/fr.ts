@@ -159,7 +159,7 @@ const ONE_PATTERN = "1(?![\\p{L}\\p{N}]|[.,]\\d{3}(?!\\d)|\\s\\d{3}(?!\\d))";
 const NUMBER_ELISION_WORDS = new Set(["de", "que"]);
 
 const ELISION_PATTERN = new RegExp(
-  `(?<![\\p{L}\\p{N}'’])(${Object.keys(ELIDED_FORMS).join("|")})\\s+((?:@\\w\\{[^}]*\\})*)(\\p{L}[\\p{L}'’-]*|${ONE_PATTERN})`,
+  `(?<![\\p{L}\\p{N}'’\\-‐‑])(${Object.keys(ELIDED_FORMS).join("|")})\\s+((?:@\\w\\{[^}]*\\})*)(\\p{L}[\\p{L}'’-]*|${ONE_PATTERN})`,
   "giu",
 );
 
