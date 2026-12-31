@@ -9,12 +9,12 @@
   "option": {
     "1": {
       "label": "请求对战",
-      "tooltip": "(-)艰难的对战\n(+)习得虫系招式",
+      "tooltip": "（－）艰难的对战\n（＋）习得虫系招式",
       "selected": "对战，呃？\n我的虫系宝可梦早就准备好了。"
     },
     "2": {
       "label": "展示虫宝可梦",
-      "tooltip": "(+)获得一件道具",
+      "tooltip": "（＋）获得一件道具",
       "disabledTooltip": "你需要至少携带\n一只虫系宝可梦",
       "selected": "你向训练师展示了你所有的虫系宝可梦",
       "selected0To1": "哈？你才有{{numBugTypes, fullwidth}}。$你对我来说真是浪费时间。",
@@ -25,7 +25,7 @@
     },
     "3": {
       "label": "赠送虫系道具",
-      "tooltip": "(-)给予训练师{{requiredBugItems}}\n(+)得到一件礼物",
+      "tooltip": "（－）给予训练师{{requiredBugItems}}\n（＋）得到一件礼物",
       "disabledTooltip": "你需要一件{{requiredBugItems}}\n才能选择",
       "selectPrompt": "选择一件道具",
       "invalidSelection": "宝可梦未持有该类道具",

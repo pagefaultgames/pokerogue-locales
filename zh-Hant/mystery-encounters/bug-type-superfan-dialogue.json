@@ -9,12 +9,12 @@
   "option": {
     "1": {
       "label": "請求對戰",
-      "tooltip": "(-)艱難的對戰\n(+)習得蟲系招式",
+      "tooltip": "（－）艱難的對戰\n（＋）習得蟲系招式",
       "selected": "對戰，呃？\n我的蟲系寶可夢早就準備好了。"
     },
     "2": {
       "label": "展示蟲寶可夢",
-      "tooltip": "(+)獲得一件道具",
+      "tooltip": "（＋）獲得一件道具",
       "disabledTooltip": "你需要至少攜帶\n一隻蟲系寶可夢",
       "selected": "你向訓練師展示了你所有的蟲系寶可夢",
       "selected0To1": "哈？你才有{{numBugTypes, fullwidth}}。$你對我來說真是浪費時間。",
@@ -25,8 +25,8 @@
     },
     "3": {
       "label": "贈送蟲系道具",
-      "tooltip": "(-)給予訓練師{{requiredBugItems}}\n(+)得到一件禮物",
-      "disabledTooltip": "你需要一件{{requiredBugItems}}\n才能選擇 ",
+      "tooltip": "（－）給予訓練師{{requiredBugItems}}\n（＋）得到一件禮物",
+      "disabledTooltip": "你需要一件{{requiredBugItems}}\n才能選擇",
       "selectPrompt": "選擇一件道具",
       "invalidSelection": "寶可夢未持有該類道具",
       "selected": "你遞交了{{selectedItem}}.",

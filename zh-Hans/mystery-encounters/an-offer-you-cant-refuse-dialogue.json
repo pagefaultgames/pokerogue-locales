@@ -8,18 +8,18 @@
   "option": {
     "1": {
       "label": "接受交易",
-      "tooltip": "(-)失去{{strongestPokemon}}\n(+)获得一个@[TOOLTIP_TITLE]{ {{itemName}}}\n(+)获得{{price, money, fullwidth}}",
+      "tooltip": "（－）失去{{strongestPokemon}}\n（＋）获得一个@[TOOLTIP_TITLE]{ {{itemName}}}\n（＋）获得{{price, money, fullwidth}}",
       "selected": "太棒了！@d{32}过来吧，{{strongestPokemon}}！$现在是时候向游艇俱乐部的那帮小子炫耀一番了！$他们肯定得酸爆了！"
     },
     "2": {
       "label": "敲诈他",
-      "tooltip": "(+){{option2PrimaryName}}使用{{moveOrAbility}}\n(+)获得{{price, money, fullwidth}}",
+      "tooltip": "（＋）{{option2PrimaryName}}使用{{moveOrAbility}}\n（＋）获得{{price, money, fullwidth}}",
       "tooltipDisabled": "你的宝可梦需要具备某些\n特性或招式才能选择此项",
       "selected": "我的天，你抢劫我。{{liepardName}}，走了！$我要找律师告你！"
     },
     "3": {
       "label": "离开",
-      "tooltip": "(-)无奖励",
+      "tooltip": "（－）无奖励",
       "selected": "真够跌份儿的……$啊，好吧。那我们回游艇吧，{{liepardName}}。"
     }
   }

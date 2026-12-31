@@ -10,23 +10,23 @@
   "option": {
     "1": {
       "label": "外卖",
-      "tooltip": "(-)使用速度\n(+)赚取@[MONEY]{金钱}",
+      "tooltip": "（－）使用速度\n（＋）赚取@[MONEY]{金钱}",
       "selected": "您的{{selectedPokemon}}轮班为客户配送订单。"
     },
     "2": {
       "label": "仓管",
-      "tooltip": "(-)使用力量和耐力\n(+)赚取@[MONEY]{金钱}",
+      "tooltip": "（－）使用力量和耐力\n（＋）赚取@[MONEY]{金钱}",
       "selected": "你的{{selectedPokemon}}轮班工作，在仓库内搬运物品。"
     },
     "3": {
       "label": "销售",
-      "tooltip": "(-)你的{{option3PrimaryName}}使用{{option3PrimaryMove}}\n(+)赚取@[MONEY]{金钱}",
+      "tooltip": "（－）你的{{option3PrimaryName}}使用{{option3PrimaryMove}}\n（＋）赚取@[MONEY]{金钱}",
       "disabledTooltip": "你的宝可梦需要习得\n适合这份工作的招式",
       "selected": "你的{{option3PrimaryName}}花费一天时间\n使用{{option3PrimaryMove}}来吸引客户！"
     }
   },
   "jobCompleteGood": "谢谢你的帮助！\n你的{{selectedPokemon}}帮了大忙了！这是你的日结。",
   "jobCompleteBad": "你的{{selectedPokemon}}也帮了不少忙！这是你的日结。",
-  "pokemonTired": "你的{{selectedPokemon}}疲惫不堪！\n它所有招式的PP值只剩2点！",
+  "pokemonTired": "你的{{selectedPokemon}}疲惫不堪！\n它所有招式的PP值只剩２点！",
   "outro": "下次还来帮忙啊！"
 }

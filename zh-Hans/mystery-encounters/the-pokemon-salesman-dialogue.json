@@ -9,14 +9,14 @@
   "option": {
     "1": {
       "label": "接受",
-      "tooltip": "(-)支付{{price, money, fullwidth}}\n(+)获得{{purchasePokemon}}和\n它的隐藏特性",
-      "tooltipShiny": "(-)支付{{price, money, fullwidth}}\n(+)获得一只闪光的\n{{purchasePokemon}}",
+      "tooltip": "（－）支付{{price, money, fullwidth}}\n（＋）获得{{purchasePokemon}}和\n它的隐藏特性",
+      "tooltipShiny": "（－）支付{{price, money, fullwidth}}\n（＋）获得一只闪光的\n{{purchasePokemon}}",
       "selectedMessage": "你花了一大笔钱买了{{purchasePokemon}}.",
       "selectedDialogue": "非常好的选择！$我看得出来你对商业有敏锐的眼光。$哦，对了……@d{64}不接受退货，你懂吗？"
     },
     "2": {
       "label": "拒绝",
-      "tooltip": "(-)无奖励",
+      "tooltip": "（－）无奖励",
       "selected": "不？@d{32} 你说不要？$又不会让你吃亏！"
     }
   }
